@@ -1,0 +1,270 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-Hant"><head><meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><title>我的料理手帳</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;min-height:max(884px,100dvh);}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary-container":"#fcfcff","surface-container-low":"#f5f3f0","on-primary-fixed":"#390b00","on-tertiary":"#ffffff","surface-variant":"#e4e2df","inverse-primary":"#ffb59d","outline-variant":"#e1bfb5","secondary-container":"#b6edc2","on-surface":"#1b1c1a","inverse-surface":"#30312f","outline":"#8d7168","tertiary-fixed-dim":"#88ceff","tertiary-container":"#007cb1","on-secondary-fixed":"#00210e","on-background":"#1b1c1a","on-tertiary-fixed":"#001e2f","surface-container-highest":"#e4e2df","secondary-fixed":"#b9efc5","secondary-fixed-dim":"#9dd3aa","on-secondary":"#ffffff","on-primary-container":"#fffbff","surface-dim":"#dbdad7","error":"#ba1a1a","surface-bright":"#fbf9f6","primary":"#a83301","on-error":"#ffffff","surface-container-lowest":"#ffffff","surface":"#fbf9f6","on-secondary-fixed-variant":"#1e5031","on-primary":"#ffffff","secondary":"#376847","surface-container-high":"#eae8e5","on-secondary-container":"#3b6d4b","on-primary-fixed-variant":"#842500","surface-container":"#efeeeb","surface-tint":"#ab3504","on-tertiary-fixed-variant":"#004c6e","primary-fixed":"#ffdbd0","tertiary":"#00628d","error-container":"#ffdad6","primary-fixed-dim":"#ffb59d","inverse-on-surface":"#f2f0ed","tertiary-fixed":"#c8e6ff","primary-container":"#ca4a1c","on-error-container":"#93000a","background":"#fbf9f6","on-surface-variant":"#59413a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-xl":"2rem","space-xs":"0.25rem","gutter":"1rem","space-md":"1rem","space-lg":"1.5rem","margin":"1.25rem"},"fontFamily":{"body-md":["DM Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["DM Sans"],"display-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-lg":["DM Sans"],"label-lg":["Plus Jakarta Sans"]},"fontSize":{"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"label-md":["13px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["15px",{"lineHeight":"20px","fontWeight":"600"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(30,24,18,0.06)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><button aria-label="返回" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors active:scale-95" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">我的料理手帳</h1></div><div class="flex items-center gap-space-xs"><button aria-label="切換視圖或篩選" class="w-11 h-11 flex items-center justify-center rounded-full text-primary hover:bg-primary/10 transition-colors active:scale-95"><span class="material-symbols-outlined text-[22px]">calendar_month</span></button><button aria-label="篩選搜尋" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95"><span class="material-symbols-outlined text-[22px]">tune</span></button></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1"><div class="flex flex-col w-full relative -mx-margin">
+<!-- Underneath/Background: Tamagoyaki Step 3 cooking guide context (visible beneath translucent overlay) -->
+<div aria-hidden="true" class="px-margin pt-2 pb-24 opacity-40 blur-[1.5px] pointer-events-none select-none transition-all duration-300">
+<div class="flex items-center justify-between py-space-xs mb-space-sm">
+<span class="font-label-md text-label-md text-primary font-bold tracking-wide">步驟 3 / 4</span>
+<span class="font-label-sm text-label-sm px-space-sm py-0.5 rounded-full bg-secondary/15 text-secondary font-semibold">烹飪中 · 進行中</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-space-xs">分層倒蛋液與快手翻捲</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">將拌勻的高湯蛋汁分 3-4 次薄倒入鍋，每一次起泡即迅速向前推捲整齊。</p>
+<!-- Context Step Card with pan visual -->
+<div class="relative w-full h-52 rounded-xl overflow-hidden bg-surface-container shadow-sm mb-space-md">
+<img class="w-full h-full object-cover" data-alt="A steaming golden Japanese dashi tamagoyaki roll sizzling gently inside an authentic rectangular copper tamagoyaki pan over soft blue kitchen flame, traditional wooden counter atmosphere, warm amber culinary lighting, shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVHTJOaywyMV3_PogykoIUVM1Z9OFxOIeagv2UjHDaZ1LDNm2UCf1rl58bJudmeOpGlcVKVohx7RsUmxlGldSflUAdh8I1qvtKFoGT_Oo93OzsxKGUy28BgOoNK19H-YEPHZhPRN_9LEkg7kq3-c7XnxR95ih6Ay04inHuccdOMjqvy85Na8VyxiPqHOdOjdVqPJmD-gh_FZlg28boYKoK4y0ii5MPAkDsIYqfittt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent flex items-end p-space-md">
+<div class="text-on-tertiary-container">
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed">關鍵道具提示</p>
+<p class="font-headline-sm text-headline-sm font-bold">13×18cm 關東型純銅厚手玉子燒鍋</p>
+</div>
+</div>
+</div>
+<div class="space-y-space-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<span class="font-body-md text-body-md text-on-surface">蛋液用量：每層約 45ml</span>
+<span class="font-label-md text-label-md text-primary font-bold">倒第 2 次</span>
+</div>
+</div>
+</div>
+<!-- Dimmed Ambient Backdrop Overlay -->
+<div class="fixed inset-0 z-40 bg-on-surface/60 backdrop-blur-sm transition-opacity duration-300" id="modal-scrim"></div>
+<!-- Bottom Sheet Drawer Modal -->
+<div aria-labelledby="drawer-title" aria-modal="true" class="fixed inset-x-0 bottom-0 z-50 max-h-[777px] flex flex-col rounded-t-[28px] bg-surface-container-lowest shadow-[0_-8px_32px_rgba(30,24,18,0.18)] transition-transform duration-300 ease-out transform translate-y-0" id="modal-sheet" role="dialog">
+<!-- Drag Handle -->
+<div class="w-full pt-3 pb-2 flex items-center justify-center cursor-grab active:cursor-grabbing">
+<div class="w-12 h-1.5 rounded-full bg-surface-variant"></div>
+</div>
+<!-- Header Row -->
+<div class="px-space-lg pt-space-xs pb-space-sm flex items-center justify-between gap-space-sm">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary">
+<span class="text-[13px]">🍳</span>
+<span class="font-label-sm text-label-sm font-bold tracking-tight">專用鍋具 · 日本職人手作</span>
+</div>
+<button aria-label="關閉說明" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors active:scale-95" id="close-btn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Title & Identity Area -->
+<div class="px-space-lg pb-space-md flex items-start gap-space-md">
+<div class="w-14 h-14 shrink-0 rounded-2xl bg-gradient-to-br from-primary-fixed to-primary/20 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[30px] text-primary" style="font-variation-settings: 'FILL' 1;">soup_kitchen</span>
+</div>
+<div class="flex-1 min-w-0">
+<h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight" id="drawer-title">銅製玉子燒鍋 <span class="font-body-sm text-body-sm font-normal text-on-surface-variant block mt-0.5">(13×18cm 關東型)</span></h2>
+<p class="font-label-md text-label-md text-primary mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+          純銅極速均勻導熱 · 厚蛋燒鬆軟水嫩的靈魂之器
+        </p>
+</div>
+</div>
+<!-- Scrollable Educational Drawer Body -->
+<div class="flex-1 overflow-y-auto px-space-lg space-y-space-lg pb-safe">
+<!-- Key Specs Horizontal Badges Grid -->
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-2 rounded-2xl">
+<div class="flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-lowest">
+<span class="material-symbols-outlined text-primary text-[18px]">straighten</span>
+<div class="min-w-0">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">尺寸規格</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate block">13×18cm 關東長方</span>
+</div>
+</div>
+<div class="flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-lowest">
+<span class="material-symbols-outlined text-primary text-[18px]">layers</span>
+<div class="min-w-0">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">鍛造工藝</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate block">高純紫銅 + 內鍍錫</span>
+</div>
+</div>
+<div class="flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-lowest">
+<span class="material-symbols-outlined text-primary text-[18px]">speed</span>
+<div class="min-w-0">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">超高導熱</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate block">鐵5倍 / 不銹鋼25倍</span>
+</div>
+</div>
+<div class="flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-lowest">
+<span class="material-symbols-outlined text-primary text-[18px]">scale</span>
+<div class="min-w-0">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">鍋體手感</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate block">約 680g 穩重厚手</span>
+</div>
+</div>
+</div>
+<!-- Section 1: 為什麼專業料亭非純銅鍋不可？ -->
+<section class="space-y-space-sm">
+<div class="flex items-center gap-2">
+<span class="text-primary text-[18px]">🌟</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">為什麼專業料亭非純銅鍋不可？</h3>
+</div>
+<div class="space-y-space-sm">
+<!-- Card 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-[0_4px_16px_rgba(30,24,18,0.04)]">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-on-primary-fixed text-[18px]">heat</span>
+</div>
+<div class="flex-1">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">零溫差均勻受熱</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                  純銅導熱率極佳，能讓整張鍋底與四向側壁於瞬間達到完全一致的溫度，徹底杜絕因瓦斯爐心局部受熱導致的黑焦斑紋，讓整份蛋汁在受熱瞬間綿密膨脹、質地細緻宛若布丁。
+                </p>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-[0_4px_16px_rgba(30,24,18,0.04)]">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant text-[18px]">thermostat</span>
+</div>
+<div class="flex-1">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">離火即降溫的敏銳控溫</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                  銅鍋蓄熱低而熱傳導神速。一旦發現蛋皮稍微冒出過大的氣泡，只需稍微將鍋底懸空或離火 2 秒，鍋溫便立即煞車降溫，能隨心所欲掌控蛋卷的水潤半熟度，絕不風乾乾柴。
+                </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: 本步驟實戰操作要領 -->
+<section class="space-y-space-sm">
+<div class="flex items-center gap-2">
+<span class="text-primary text-[18px]">🔥</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">本步驟實戰操作要領（分層翻捲專用）</h3>
+</div>
+<div class="space-y-space-xs rounded-2xl bg-surface-container-low p-space-sm">
+<!-- Step 1 -->
+<div class="p-space-sm rounded-xl bg-surface-container-lowest flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface mb-0.5">熱鍋判定：水珠滾動測溫法</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">中小火預熱 50-60 秒，指尖沾一滴水甩入鍋內，若水珠瞬間凝聚成小圓球輕快滾動並蒸發，即表示鍋面已達 160°C 的最佳下蛋火候。</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="p-space-sm rounded-xl bg-surface-container-lowest flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface mb-0.5">均勻油膜浸潤</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">倒蛋液前，以折疊廚房紙巾沾薄薄一層芥花油，仔細拭過鍋底及直角垂直四角。油亮即可，切忌積油沉底以防蛋皮滑散。</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="p-space-sm rounded-xl bg-surface-container-lowest flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface mb-0.5">善用直角內壁整形</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">13×18cm 的方正立體壁面是整形利器。每捲一次將蛋卷推至前端直角處，以木筷輕壓定型數秒，切開時便會呈現飽滿規整的方形切面。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: 居家保養與清洗避坑指南 -->
+<section class="space-y-space-sm">
+<div class="flex items-center gap-2">
+<span class="text-primary text-[18px]">💡</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">居家保養與清洗避坑指南</h3>
+</div>
+<div class="p-space-md rounded-2xl bg-primary-fixed/30 space-y-space-sm">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">warning</span>
+<div>
+<p class="font-label-md text-label-md text-on-primary-fixed font-bold">嚴禁乾燒與金屬刮擦</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">內層純手工手工鍍錫層熔點僅約 232°C。切忌開大火空燒鍋具，操作翻捲請一律使用天然木筷或矽膠刮刀，切勿使用不鏽鋼鍋鏟刮傷內層。</p>
+</div>
+</div>
+<div class="flex items-start gap-2.5 pt-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">water_drop</span>
+<div>
+<p class="font-label-md text-label-md text-secondary font-bold">免洗劑溫水清洗 · 養成天然油膜</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">起鍋後趁鍋身微溫，以溫熱水搭配柔軟海綿輕刷即可除去蛋漬。洗淨後擦乾水分並用廚房紙巾塗上一層薄食用油養護防氧化。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: 若手邊無銅鍋？常見替代方案 -->
+<section class="space-y-space-sm mb-2">
+<div class="flex items-center gap-2">
+<span class="text-secondary text-[18px]">🔄</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">手邊無銅鍋時的替代備選</h3>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1.5 mb-1 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">pan_tool</span>
+<span class="font-label-md text-label-md font-bold">不沾玉子燒鍋</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] leading-snug">新手極友善，只需中小火烹煮。唯受熱較平緩，膨鬆度稍遜純銅鍋。</p>
+</div>
+<span class="mt-2 text-right font-label-sm text-label-sm text-primary font-semibold">初學者首選 ›</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1.5 mb-1 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">circle</span>
+<span class="font-label-md text-label-md font-bold">圓形平底不沾鍋</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] leading-snug">先將蛋液薄煎，兩側向內折成方條狀後再往前捲起，亦能形成厚煎蛋包。</p>
+</div>
+<span class="mt-2 text-right font-label-sm text-label-sm text-secondary font-semibold">家常應急 ›</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Sticky Bottom Action Area -->
+<div class="p-space-md pt-space-xs bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_-4px_16px_rgba(30,24,18,0.06)] flex flex-col gap-2">
+<button class="w-full h-12 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md active:scale-[0.99] transition-all" id="confirm-btn">
+<span>我已瞭解要訣 · 關閉說明返回料理</span>
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</button>
+<p class="font-label-sm text-label-sm text-center text-on-surface-variant flex items-center justify-center gap-1">
+<span>💡</span>
+<span>小撇步：倒入蛋液時有細微「嘶」聲即是最佳火候喔！</span>
+</p>
+</div>
+</div>
+<script>
+    (function() {
+      const sheet = document.getElementById('modal-sheet');
+      const scrim = document.getElementById('modal-scrim');
+      const closeBtn = document.getElementById('close-btn');
+      const confirmBtn = document.getElementById('confirm-btn');
+
+      function closeModal() {
+        if (!sheet || !scrim) return;
+        sheet.classList.add('translate-y-full');
+        scrim.classList.add('opacity-0', 'pointer-events-none');
+        setTimeout(() => {
+          sheet.style.display = 'none';
+          scrim.style.display = 'none';
+        }, 300);
+      }
+
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      if (confirmBtn) confirmBtn.addEventListener('click', closeModal);
+      if (scrim) scrim.addEventListener('click', closeModal);
+    })();
+  </script>
+</div></main><script src="../pwa-register.js"></script></body></html>
+

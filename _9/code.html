@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-Hant"><head><meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><title>我的料理手帳</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;min-height:max(884px,100dvh);}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary-container":"#fcfcff","surface-container-low":"#f5f3f0","on-primary-fixed":"#390b00","on-tertiary":"#ffffff","surface-variant":"#e4e2df","inverse-primary":"#ffb59d","outline-variant":"#e1bfb5","secondary-container":"#b6edc2","on-surface":"#1b1c1a","inverse-surface":"#30312f","outline":"#8d7168","tertiary-fixed-dim":"#88ceff","tertiary-container":"#007cb1","on-secondary-fixed":"#00210e","on-background":"#1b1c1a","on-tertiary-fixed":"#001e2f","surface-container-highest":"#e4e2df","secondary-fixed":"#b9efc5","secondary-fixed-dim":"#9dd3aa","on-secondary":"#ffffff","on-primary-container":"#fffbff","surface-dim":"#dbdad7","error":"#ba1a1a","surface-bright":"#fbf9f6","primary":"#a83301","on-error":"#ffffff","surface-container-lowest":"#ffffff","surface":"#fbf9f6","on-secondary-fixed-variant":"#1e5031","on-primary":"#ffffff","secondary":"#376847","surface-container-high":"#eae8e5","on-secondary-container":"#3b6d4b","on-primary-fixed-variant":"#842500","surface-container":"#efeeeb","surface-tint":"#ab3504","on-tertiary-fixed-variant":"#004c6e","primary-fixed":"#ffdbd0","tertiary":"#00628d","error-container":"#ffdad6","primary-fixed-dim":"#ffb59d","inverse-on-surface":"#f2f0ed","tertiary-fixed":"#c8e6ff","primary-container":"#ca4a1c","on-error-container":"#93000a","background":"#fbf9f6","on-surface-variant":"#59413a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-xl":"2rem","space-xs":"0.25rem","gutter":"1rem","space-md":"1rem","space-lg":"1.5rem","margin":"1.25rem"},"fontFamily":{"body-md":["DM Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["DM Sans"],"display-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-lg":["DM Sans"],"label-lg":["Plus Jakarta Sans"]},"fontSize":{"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"label-md":["13px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["15px",{"lineHeight":"20px","fontWeight":"600"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(30,24,18,0.06)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><button aria-label="返回" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors active:scale-95" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">我的料理手帳</h1></div><div class="flex items-center gap-space-xs"><button aria-label="切換視圖或篩選" class="w-11 h-11 flex items-center justify-center rounded-full text-primary hover:bg-primary/10 transition-colors active:scale-95"><span class="material-symbols-outlined text-[22px]">calendar_month</span></button><button aria-label="篩選搜尋" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95"><span class="material-symbols-outlined text-[22px]">tune</span></button></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1"><div class="flex flex-col w-full pb-10 space-y-5">
+<!-- 1. Chef Profile & Quick Stats Summary -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.06)] relative overflow-hidden">
+<!-- Warm subtle atmospheric gradient -->
+<div class="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-primary/5 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-8 -left-8 w-32 h-32 rounded-full bg-secondary/10 blur-xl pointer-events-none"></div>
+<div class="flex items-center gap-space-md relative z-10">
+<div class="relative">
+<img class="w-16 h-16 rounded-full object-cover shadow-sm ring-0" data-alt="Warm portrait of Alex, a passionate cheerful young home cook wearing a rustic linen apron in a cozy sunlit wooden kitchen, soft warm lighting, cinematic culinary portrait with blurred herb pots in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrIjK8cjXnEfYbwTUN53sEBpeXt_jzqRztL0enCAJH8U1aog-oo36avTp6JqnVRCQ0Z8RUNy-hsuv6B8wBObrSIBM-8102MKcS6ocAzXhpOTC7N6KE43Dd8FPRcg3mTgMmb74ROZAWbV2LS2JbJ_h7AmgzR8e2M4J5Rhjl3SwCHkc6CGtzlznEV8GBvWYPpDmcU2oU5O88XpIJDZpZFsB--DbHZ0yMVkGuIGhduL0s"/>
+<span class="absolute -bottom-1 -right-1 bg-primary text-on-primary text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-label-sm shadow-sm">Lv3</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate">料理小當家 Alex</h2>
+<span class="inline-flex items-center text-primary text-xs bg-primary/10 px-2 py-0.5 rounded-full font-label-sm">
+<span class="material-symbols-outlined text-[13px] mr-0.5" style="font-variation-settings: 'FILL' 1;">verified</span>
+            認證廚友
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">outdoor_grill</span>
+          進階家常大廚 Level 3
+        </p>
+</div>
+</div>
+<!-- Stats Grid (4 columns) -->
+<div class="grid grid-cols-4 gap-2 mt-4 pt-3 bg-surface-container-low rounded-lg p-2.5">
+<div class="flex flex-col items-center text-center">
+<span class="font-headline-md text-headline-md text-primary font-bold">12</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">解鎖美味</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="font-headline-md text-headline-md text-secondary font-bold">380</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">經驗 XP</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="font-headline-md text-headline-md text-tertiary-container font-bold">8</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">專屬勳章</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">98%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">成功率</span>
+</div>
+</div>
+<!-- Streak Bar -->
+<div class="mt-3.5 bg-surface-container-high rounded-lg p-2.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">local_fire_department</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">連續 4 週週末下廚達成 🔥</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">保持火候！離解鎖「週末大廚」徽章還差 1 週</span>
+</div>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="font-label-sm text-label-sm font-bold">4/5</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- 2. Filters & View Toggle Section -->
+<section class="space-y-3">
+<!-- Category Filter Chips (Horizontal Scrollable) -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5 -mx-margin px-margin"><button class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container shadow-[0_2px_8px_rgba(30,24,18,0.04)] transition-colors active:scale-95">
+        全部紀錄 (12)
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container shadow-[0_2px_8px_rgba(30,24,18,0.04)] transition-colors active:scale-95">
+        西式煎烤 (4)
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-transform active:scale-95">
+        日式快手 (3)
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container shadow-[0_2px_8px_rgba(30,24,18,0.04)] transition-colors active:scale-95">
+        家常暖湯 (3)
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container shadow-[0_2px_8px_rgba(30,24,18,0.04)] transition-colors active:scale-95">
+        甜點烘焙 (2)
+      </button></div>
+<!-- Sorting & View Toggle Bar -->
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-primary">grid_view</span><span>相簿檢視 · 日式快手</span></div>
+<div class="flex items-center bg-surface-container p-1 rounded-full gap-1"><button aria-label="時間軸視圖" class="w-8 h-8 rounded-full text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-all" id="timeline-btn"><span class="material-symbols-outlined text-[18px]">timeline</span></button><button aria-label="網格相簿視圖" class="w-8 h-8 rounded-full bg-surface-container-lowest text-primary shadow-sm flex items-center justify-center transition-all" id="grid-btn"><span class="material-symbols-outlined text-[18px]">grid_view</span></button></div>
+</div>
+</section>
+<!-- 3. Latest Completion Highlight (Today) -->
+<!-- 4. Cooking Timeline Cards (Historical Log) -->
+<section class="space-y-3.5"><div class="flex items-center justify-between"><h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[22px]">photo_library</span>料理作品相簿</h3><span class="font-label-sm text-label-sm text-on-surface-variant">已收錄 3 道日式快手佳餚</span></div><div class="grid grid-cols-2 gap-3"><!-- Recipe 1: 日式嫩煎厚蛋燒 --><article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(30,24,18,0.05)] flex flex-col group"><div class="relative aspect-[4/3] bg-surface-container overflow-hidden"><img alt="日式嫩煎厚蛋燒" class="w-full h-full object-cover transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9FOcBy5WbeH1NgDpfHA9JqDTOj9tvBrhm99PrwfxnB5IxUE_OIK1daT8lrH11vfq8f1L6lEAd-w_C_xB84ypbgLlzHIeZnjT2JLDeeZYGHT8zHmWNr8hBAmbkG6XC0GhmBu8I1DEgbZR_wysnuB__Yta4M-rzVCqv4DooZgxwQCLWTIlHp7F5Kln2msKzpeBBT0IHNUSU9mIgl9GdIajLqkVTyS2Pnet6kNnOopiV"/><div class="absolute top-2 left-2"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-[10px] font-semibold shadow-sm">🔥 剛出鍋</span></div><div class="absolute bottom-2 right-2"><span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-surface/85 backdrop-blur-xl text-primary font-label-sm text-[11px] font-bold shadow-sm"><span class="material-symbols-outlined text-[13px] mr-0.5" style="font-variation-settings: 'FILL' 1;">star</span>5.0</span></div></div><div class="p-2.5 flex flex-col justify-between flex-1 gap-1.5"><h4 class="font-headline-sm text-[15px] leading-tight text-on-surface font-bold truncate">日式嫩煎厚蛋燒</h4><div class="flex items-center justify-between text-on-surface-variant text-[11px] font-label-sm"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[13px] text-secondary">skillet</span>玉子燒鍋 · 料理筷</span><span>12 mins</span></div></div></article><!-- Recipe 2: 日式照燒雞肉串 --><article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(30,24,18,0.05)] flex flex-col group"><div class="relative aspect-[4/3] bg-surface-container overflow-hidden"><img alt="日式照燒雞肉串" class="w-full h-full object-cover transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdnD4o6eZaZOcvi02-Q8fA_igObBIvfs7rxDbG37LFUi5cJNP2_v34JNpflYvou5PZ2nkgim8cyC1PvPn13utnBIZ4o_FVpDcRc0_F2I0Dcj7nN2WGPSYMZ-Ip7AuUHwq6yqhm40b1gbZiHwqHADWDqNOxeuzEy_p7fJG_oy04hVHHYEFK13gbLQLajTByCPIxqh_v4KuepK7X8MGSP5zdl73COzqSt_4UiVC7WjDz"/><div class="absolute bottom-2 right-2"><span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-surface/85 backdrop-blur-xl text-primary font-label-sm text-[11px] font-bold shadow-sm"><span class="material-symbols-outlined text-[13px] mr-0.5" style="font-variation-settings: 'FILL' 1;">star</span>4.9</span></div></div><div class="p-2.5 flex flex-col justify-between flex-1 gap-1.5"><h4 class="font-headline-sm text-[15px] leading-tight text-on-surface font-bold truncate">日式照燒雞肉串</h4><div class="flex items-center justify-between text-on-surface-variant text-[11px] font-label-sm"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[13px] text-secondary">skillet</span>不沾平底鍋</span><span>15 mins</span></div></div></article><!-- Recipe 3: 日式鮭魚茶泡飯 --><article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(30,24,18,0.05)] flex flex-col group"><div class="relative aspect-[4/3] bg-surface-container overflow-hidden"><img alt="日式鮭魚茶泡飯" class="w-full h-full object-cover transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0LsQekVgx2Vwy9prVsR208RBmvxPOk-xDtAgMpgUUGLTjOP5ZNPvOajbUrdks2WcuKSMpyJckAvdPaUbrOR6E2AS2hgPN80d2vTHO628nsrAhQQ-273Y6PAcR5zTRMsbIjvwWq4pVyxkwVh0hDekZSVhmvGBHTRvRn2LY1UwEssXvLkoVwe5Qlc8RFKiECX8gPYhWxeM9ubL_MJZTBK76GPDFwaQr5JaEwCKIuCfH"/><div class="absolute bottom-2 right-2"><span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-surface/85 backdrop-blur-xl text-primary font-label-sm text-[11px] font-bold shadow-sm"><span class="material-symbols-outlined text-[13px] mr-0.5" style="font-variation-settings: 'FILL' 1;">star</span>4.8</span></div></div><div class="p-2.5 flex flex-col justify-between flex-1 gap-1.5"><h4 class="font-headline-sm text-[15px] leading-tight text-on-surface font-bold truncate">日式鮭魚茶泡飯</h4><div class="flex items-center justify-between text-on-surface-variant text-[11px] font-label-sm"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[13px] text-secondary">soup_kitchen</span>雪平鍋 · 陶碗</span><span>8 mins</span></div></div></article><!-- Slot 4: Add New Recipe Card --><div class="bg-surface-container-low/70 rounded-xl overflow-hidden border-2 border-dashed border-outline-variant hover:border-primary/50 transition-colors p-3 flex flex-col items-center justify-center text-center group cursor-pointer active:scale-95"><div class="w-11 h-11 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-2 group-hover:scale-105 transition-transform"><span class="material-symbols-outlined text-[24px]">add</span></div><span class="font-label-md text-label-md text-on-surface font-semibold">＋ 新增紀錄</span><span class="text-[11px] text-on-surface-variant font-body-sm mt-0.5 leading-snug">補記或探索更多日式快手料理</span></div></div></section>
+<!-- 5. Bottom Interactive & Exploration CTA Floating Module -->
+<section class="pt-2">
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col gap-3 shadow-[0_4px_16px_rgba(30,24,18,0.04)]">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-primary text-[20px]">edit_note</span>
+<span class="font-headline-sm text-headline-sm">還有沒記錄下來的料理魔法嗎？</span>
+</div>
+<div class="grid grid-cols-2 gap-2.5">
+<button class="flex items-center justify-center gap-1.5 py-3 px-3 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-semibold shadow-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+          手動補記一道
+        </button>
+<button class="flex items-center justify-center gap-1.5 py-3 px-3 rounded-xl bg-surface-container-lowest text-on-surface font-label-lg text-label-lg font-semibold hover:bg-surface-container transition-colors active:scale-95 shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">explore</span>
+          探索下一道菜
+        </button>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Simple view switcher micro-interaction for visual feedback
+  const timelineBtn = document.getElementById('timeline-btn');
+  const gridBtn = document.getElementById('grid-btn');
+
+  if (timelineBtn && gridBtn) {
+    timelineBtn.addEventListener('click', () => {
+      timelineBtn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      timelineBtn.classList.remove('text-on-surface-variant');
+      gridBtn.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      gridBtn.classList.add('text-on-surface-variant');
+    });
+
+    gridBtn.addEventListener('click', () => {
+      gridBtn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      gridBtn.classList.remove('text-on-surface-variant');
+      timelineBtn.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      timelineBtn.classList.add('text-on-surface-variant');
+    });
+  }
+</script></main><script src="../pwa-register.js"></script></body></html>
+

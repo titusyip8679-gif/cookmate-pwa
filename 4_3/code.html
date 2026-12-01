@@ -1,0 +1,319 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-Hant"><head><meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><title>我的料理手帳</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;min-height:max(884px,100dvh);}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary-container":"#fcfcff","surface-container-low":"#f5f3f0","on-primary-fixed":"#390b00","on-tertiary":"#ffffff","surface-variant":"#e4e2df","inverse-primary":"#ffb59d","outline-variant":"#e1bfb5","secondary-container":"#b6edc2","on-surface":"#1b1c1a","inverse-surface":"#30312f","outline":"#8d7168","tertiary-fixed-dim":"#88ceff","tertiary-container":"#007cb1","on-secondary-fixed":"#00210e","on-background":"#1b1c1a","on-tertiary-fixed":"#001e2f","surface-container-highest":"#e4e2df","secondary-fixed":"#b9efc5","secondary-fixed-dim":"#9dd3aa","on-secondary":"#ffffff","on-primary-container":"#fffbff","surface-dim":"#dbdad7","error":"#ba1a1a","surface-bright":"#fbf9f6","primary":"#a83301","on-error":"#ffffff","surface-container-lowest":"#ffffff","surface":"#fbf9f6","on-secondary-fixed-variant":"#1e5031","on-primary":"#ffffff","secondary":"#376847","surface-container-high":"#eae8e5","on-secondary-container":"#3b6d4b","on-primary-fixed-variant":"#842500","surface-container":"#efeeeb","surface-tint":"#ab3504","on-tertiary-fixed-variant":"#004c6e","primary-fixed":"#ffdbd0","tertiary":"#00628d","error-container":"#ffdad6","primary-fixed-dim":"#ffb59d","inverse-on-surface":"#f2f0ed","tertiary-fixed":"#c8e6ff","primary-container":"#ca4a1c","on-error-container":"#93000a","background":"#fbf9f6","on-surface-variant":"#59413a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-xl":"2rem","space-xs":"0.25rem","gutter":"1rem","space-md":"1rem","space-lg":"1.5rem","margin":"1.25rem"},"fontFamily":{"body-md":["DM Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["DM Sans"],"display-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-lg":["DM Sans"],"label-lg":["Plus Jakarta Sans"]},"fontSize":{"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"label-md":["13px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["15px",{"lineHeight":"20px","fontWeight":"600"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(30,24,18,0.06)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><button aria-label="返回" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors active:scale-95" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">我的料理手帳</h1></div><div class="flex items-center gap-space-xs"><button aria-label="切換視圖或篩選" class="w-11 h-11 flex items-center justify-center rounded-full text-primary hover:bg-primary/10 transition-colors active:scale-95"><span class="material-symbols-outlined text-[22px]">calendar_month</span></button><button aria-label="篩選搜尋" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95"><span class="material-symbols-outlined text-[22px]">tune</span></button></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1"><div class="flex flex-col w-full relative">
+<!-- Underlying Recipe Step 4 Preview (Simulated underneath modal scrim) -->
+<div aria-hidden="true" class="flex flex-col gap-space-md opacity-40 pointer-events-none select-none pb-12">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">skillet</span>
+        高湯玉子燒 · 步驟 4 / 5
+      </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">總耗時 18 分鐘</span>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">出鍋起鍋與竹簾塑形定型</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">將層層翻捲完成之厚蛋燒趁熱滑入天然壽司竹簾，順勢微壓修整四方稜角，靜置使蛋汁凝固相融。</p>
+<div class="w-full h-44 rounded-xl overflow-hidden bg-surface-container-high relative">
+<img class="w-full h-full object-cover" data-alt="Golden Japanese tamagoyaki layered egg roll fresh off the rectangular copper skillet being gently rolled inside an authentic woven green bamboo sushi mat on a warm wooden kitchen counter, gentle steam rising, soft warm diffused morning culinary lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhJkWvHmDPWcV7_X38VvsIT4OMTMqxMZIe4KgP57GQ_jpZhF3IVuuFg9eqqFs8_KD4a96m6lUJDZPhc7XTz7uRNXIMh9X1dfLXnP9exgNvH3tgNwmDzbS3V1WyPI_I1SCaw6hc79HsxJMu3XTncfpW7LD7RviBxjkNS0chcw4qgwUHOaTRc1Rtle-WvOudtqhdhgw7GiGhdo5XAt5ugI7yn2DvjIkKi_5RfeawqUas"/>
+</div>
+</div>
+</div>
+<!-- Frosted Dark Overlay Scrim (Sheet Backdrop) -->
+<div class="fixed inset-0 z-40 bg-on-surface/60 backdrop-blur-sm transition-opacity duration-300 ease-out" id="drawerBackdrop"></div>
+<!-- Bottom Sheet Drawer Container -->
+<section aria-labelledby="sheetTitle" aria-modal="true" class="fixed inset-x-0 bottom-0 z-50 flex flex-col max-h-[777px] bg-surface-container-lowest rounded-t-3xl shadow-[0_-8px_32px_rgba(30,24,18,0.18)] transition-transform duration-300 ease-out transform translate-y-0" id="bambooSheetDrawer" role="dialog">
+<!-- Top Drag Handle & Tactile Anchor -->
+<div class="w-full pt-3 pb-1 flex justify-center cursor-grab active:cursor-grabbing touch-none select-none" id="dragArea">
+<div class="w-12 h-1.5 rounded-full bg-outline-variant/60"></div>
+</div>
+<!-- Drawer Header -->
+<div class="px-margin pt-2 pb-space-md flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-md min-w-0">
+<!-- Tool Icon Badge -->
+<div class="w-12 h-12 shrink-0 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">table_rows</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+              步驟 4 核心器具
+            </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface truncate mt-0.5" id="sheetTitle">
+            天然壽司竹簾 (24×24cm)
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">
+            料亭玉子燒定型神器 · 方正密合不散層
+          </p>
+</div>
+</div>
+<!-- Close Button -->
+<button aria-label="關閉竹簾教學抽屜" class="w-9 h-9 shrink-0 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors active:scale-95" id="closeSheetBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Spec Badges Bar -->
+<div class="px-margin pb-space-sm flex items-center gap-space-xs flex-wrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">eco</span>
+        天然青皮竹
+      </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified_user</span>
+        無漂白無蠟
+      </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">air</span>
+        棉線編織透氣
+      </span>
+</div>
+<!-- Scrollable Drawer Body -->
+<div class="flex-1 overflow-y-auto px-margin py-space-sm space-y-space-lg overscroll-contain">
+<!-- Visual Banner Hero Placeholder -->
+<div class="relative w-full h-36 rounded-2xl overflow-hidden shadow-sm bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Close-up macro photography of Japanese chef hands gently wrapping and smoothing a warm, glossy tamagoyaki egg roll inside a light green bamboo rolling mat, steam escaping gently, studio warm culinary atmosphere, clean aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Y3PUKKgme6uBnejGxM8eimgk_Q84KJvf7vYPT4nfSouF8rqhobdozvEDpM5qUUAu7ZMhMNq71zhgx_SvGGlr1OwJlcyi_tr63clGecMC0iELMQLOB61er-mkkTxL9Wcu6PxfqrlkwRwV9SxF6M6DjAWl7C6IVQLuWxakPqsumPxzlvOUlKwsDGkCgxNFjBFt9ydgJ42Bc90yeCvlyerQ_K930T8q0XGGWaojRso-"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/70 via-on-surface/20 to-transparent flex items-end p-space-md">
+<div class="flex items-center gap-2 text-surface-container-lowest">
+<span class="material-symbols-outlined text-[20px] text-primary-fixed">auto_awesome</span>
+<span class="font-label-md text-label-md font-semibold tracking-wide">職人技藝：竹簾微壓與千層斷面修整秘密</span>
+</div>
+</div>
+</div>
+<!-- Section 1: 為什麼非用竹簾不可 -->
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="w-1.5 h-4 rounded-full bg-primary inline-block"></span>
+            為什麼玉子燒出鍋非用竹簾微壓不可？
+          </h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          方鍋煎製完成後僅是半成品，職人級「千層緊緻、多汁不裂」的終極質感，全靠離鍋後的竹簾物理微壓。
+        </p>
+<div class="space-y-space-sm pt-1">
+<!-- Card 1 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low transition-colors flex gap-space-md items-start">
+<div class="w-10 h-10 rounded-xl bg-secondary-container text-on-secondary-container shrink-0 flex items-center justify-center font-bold text-lg">
+              🎋
+            </div>
+<div class="flex flex-col gap-0.5">
+<h4 class="font-label-lg text-label-lg text-on-surface">自然微壓使蛋層緊密相融</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                剛出鍋內部仍具餘溫高湯蒸氣，竹簾均勻施予微壓，使層與層間的凝固蛋白質緊密交融，厚切時絕不脫落分層。
+              </p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low transition-colors flex gap-space-md items-start">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-on-primary-fixed-variant shrink-0 flex items-center justify-center font-bold text-lg">
+              🌬️
+            </div>
+<div class="flex flex-col gap-0.5">
+<h4 class="font-label-lg text-label-lg text-on-surface">天然竹條微隙透氣排濕</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                若用保鮮膜會積聚冷凝水倒流浸泡外皮；天然竹條孔隙能引導過剩蒸氣逸散，保持表皮乾爽光澤與彈性。
+              </p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low transition-colors flex gap-space-md items-start">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed-variant shrink-0 flex items-center justify-center font-bold text-lg">
+              📐
+            </div>
+<div class="flex flex-col gap-0.5">
+<h4 class="font-label-lg text-label-lg text-on-surface">修復鍋邊圓角，塑造俐落方形柱</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                鍋內翻捲常有兩側偏厚或邊角圓弧；透過竹簾四邊收束輕推，瞬間校正出如料亭板前般對稱工整的長方磚。
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: 料亭職人竹簾微壓 3 大手勢要訣 -->
+<div class="space-y-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="w-1.5 h-4 rounded-full bg-secondary inline-block"></span>
+          料亭職人竹簾微壓 3 大手勢要訣
+        </h3>
+<div class="space-y-space-md relative">
+<!-- Step 1 -->
+<div class="flex gap-space-md relative">
+<div class="flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center shadow-sm">
+                1
+              </div>
+<div class="w-0.5 flex-1 bg-outline-variant/40 mt-1"></div>
+</div>
+<div class="flex-1 pb-space-sm">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">趁熱移簾 · 居中順紋包裹</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                起鍋後 10 秒內將玉子燒移至竹簾下 1/3 處（使竹條平行於蛋捲長軸方向）。雙手大拇指推起竹簾底端，其餘四指微托蛋捲表面，一氣呵成順勢向前滾動包裹。
+              </p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex gap-space-md relative">
+<div class="flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center shadow-sm">
+                2
+              </div>
+<div class="w-0.5 flex-1 bg-outline-variant/40 mt-1"></div>
+</div>
+<div class="flex-1 pb-space-sm">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">四角微攏 · 手溫輕壓 3 分鐘</h4>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">timer</span>
+                  靜置 3:00
+                </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                包裹完成後，掌心自然彎曲成拱橋狀，溫柔撫勻四邊角稜線約 10~15 秒微壓成型，並以竹簾原形靜置定型 3 分鐘（亦可在兩端套上細橡皮筋，切忌勒壓過緊留下深痕）。
+              </p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex gap-space-md">
+<div class="flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center shadow-sm">
+                3
+              </div>
+</div>
+<div class="flex-1">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">逆向平推開簾 · 刀刃微潤厚切</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                定型倒數結束後，手指撫著簾端逆向推平展開。此時蛋柱完美方正、彈韌飽滿；靜待溫度微降，刀刃沾附極薄水氣後拉切成 2cm 均勻厚片，斷面如羊脂玉般緻密無瑕。
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: 主廚實戰防失敗叮嚀 -->
+<div class="rounded-2xl bg-primary-fixed/35 p-space-md flex gap-space-sm items-start shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px] shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">
+          lightbulb
+        </span>
+<div class="flex flex-col gap-1">
+<div class="font-label-lg text-label-lg text-on-primary-fixed font-bold flex items-center gap-1">
+            主廚實戰防失敗叮嚀：施力「如握生雀」
+          </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            竹簾的關鍵是「微形整頓」而非「強行壓榨」。切記雙手不可重壓擠出珍貴高湯——若發現簾縫滲出大量金黃湯汁，即代表施力過猛，會使口感變硬乾澀！
+          </p>
+</div>
+</div>
+<!-- Section 4: 日常養護與衛生指南 -->
+<div class="p-space-md rounded-2xl bg-surface-container flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px] shrink-0 mt-0.5">clean_hands</span>
+<div class="space-y-1">
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">竹簾日常養護與衛生</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            使用後以溫水搭配棕刷「順著竹紋」洗淨蛋渣。清洗後務必立起置於陰涼通風處完全晾乾，嚴禁長時間浸泡水中或置入高溫烘碗機，以免天然竹條彎曲或霉變。
+          </p>
+</div>
+</div>
+<!-- Bottom Padding placeholder to clear CTA bar -->
+<div class="h-4"></div>
+</div>
+<!-- Section 5: Bottom Floating Action CTA -->
+<div class="px-margin py-3 bg-surface-container-lowest shadow-[0_-4px_20px_rgba(30,24,18,0.06)] flex flex-col gap-2">
+<button class="w-full h-12 rounded-2xl bg-primary hover:bg-primary-container active:scale-[0.99] text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md transition-all duration-150" id="confirmTimerBtn" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">timer</span>
+<span>我已知曉塑形要領 · 開始定型倒數 3 分鐘</span>
+</button>
+<div class="flex items-center justify-center gap-4 py-1">
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors py-1" id="secondaryCloseBtn" type="button">
+          稍後再看，先返回料理步驟
+        </button>
+</div>
+</div>
+</section>
+<!-- Interactive Logic for Drawer Dismiss & Timer Trigger -->
+<script>
+    (function() {
+      const drawer = document.getElementById('bambooSheetDrawer');
+      const backdrop = document.getElementById('drawerBackdrop');
+      const closeBtn = document.getElementById('closeSheetBtn');
+      const secondaryCloseBtn = document.getElementById('secondaryCloseBtn');
+      const confirmTimerBtn = document.getElementById('confirmTimerBtn');
+
+      function closeDrawer() {
+        if (!drawer || !backdrop) return;
+        drawer.style.transform = 'translateY(100%)';
+        backdrop.style.opacity = '0';
+        setTimeout(() => {
+          drawer.classList.add('hidden');
+          backdrop.classList.add('hidden');
+        }, 300);
+      }
+
+      function startTimerAction() {
+        const originalText = confirmTimerBtn.innerHTML;
+        confirmTimerBtn.innerHTML = `
+          <span class="material-symbols-outlined text-[20px] animate-spin">progress_activity</span>
+          <span>已啟動定型計時 (03:00)...</span>
+        `;
+        confirmTimerBtn.classList.remove('bg-primary');
+        confirmTimerBtn.classList.add('bg-secondary');
+        
+        setTimeout(() => {
+          closeDrawer();
+        }, 800);
+      }
+
+      if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+      if (secondaryCloseBtn) secondaryCloseBtn.addEventListener('click', closeDrawer);
+      if (backdrop) backdrop.addEventListener('click', closeDrawer);
+      if (confirmTimerBtn) confirmTimerBtn.addEventListener('click', startTimerAction);
+
+      // Handle touch drag to dismiss on mobile
+      let startY = 0;
+      let currentY = 0;
+      const dragArea = document.getElementById('dragArea');
+
+      if (dragArea && drawer) {
+        dragArea.addEventListener('touchstart', (e) => {
+          startY = e.touches[0].clientY;
+        }, { passive: true });
+
+        dragArea.addEventListener('touchmove', (e) => {
+          currentY = e.touches[0].clientY;
+          const diff = currentY - startY;
+          if (diff > 0) {
+            drawer.style.transform = `translateY(${diff}px)`;
+          }
+        }, { passive: true });
+
+        dragArea.addEventListener('touchend', () => {
+          const diff = currentY - startY;
+          if (diff > 120) {
+            closeDrawer();
+          } else {
+            drawer.style.transform = 'translateY(0)';
+          }
+        });
+      }
+    })();
+  </script>
+</div></main><script src="../pwa-register.js"></script></body></html>
+

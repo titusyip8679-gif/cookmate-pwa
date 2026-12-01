@@ -1,0 +1,241 @@
+﻿<!DOCTYPE html>
+
+<html lang="en"><head><meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "secondary-fixed": "#b9efc5", "tertiary-fixed-dim": "#88ceff", "tertiary": "#00628d", "on-primary": "#ffffff", "primary-fixed": "#ffdbd0", "surface-container": "#efeeeb", "on-tertiary-container": "#fcfcff", "on-tertiary-fixed-variant": "#004c6e", "on-error": "#ffffff", "on-primary-fixed": "#390b00", "background": "#fbf9f6", "surface-variant": "#e4e2df", "on-background": "#1b1c1a", "on-tertiary": "#ffffff", "surface-container-lowest": "#ffffff", "error": "#ba1a1a", "on-primary-container": "#fffbff", "primary-container": "#ca4a1c", "surface-dim": "#dbdad7", "on-secondary-fixed-variant": "#1e5031", "on-surface-variant": "#59413a", "inverse-on-surface": "#f2f0ed", "secondary-container": "#b6edc2", "primary-fixed-dim": "#ffb59d", "surface-container-high": "#eae8e5", "on-secondary": "#ffffff", "secondary": "#376847", "surface-bright": "#fbf9f6", "tertiary-fixed": "#c8e6ff", "on-surface": "#1b1c1a", "surface-container-highest": "#e4e2df", "inverse-surface": "#30312f", "tertiary-container": "#007cb1", "surface-tint": "#ab3504", "on-tertiary-fixed": "#001e2f", "inverse-primary": "#ffb59d", "on-secondary-container": "#3b6d4b", "surface": "#fbf9f6", "error-container": "#ffdad6", "on-secondary-fixed": "#00210e", "outline": "#8d7168", "primary": "#a83301", "on-primary-fixed-variant": "#842500", "surface-container-low": "#f5f3f0", "on-error-container": "#93000a", "outline-variant": "#e1bfb5", "secondary-fixed-dim": "#9dd3aa" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-xl": "2rem", "space-lg": "1.5rem", "gutter": "1rem", "margin": "1.25rem", "space-sm": "0.5rem", "space-md": "1rem" }, fontFamily: { "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-sm": ["DM Sans"], "body-md": ["DM Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["DM Sans"], "label-lg": ["Plus Jakarta Sans"] }, fontSize: { "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between"><button aria-label="Go back" class="w-11 h-11 flex items-center justify-center text-on-surface rounded-full hover:bg-surface-variant transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">chevron_left</span></button><h1 class="font-headline-md text-headline-md text-on-surface text-center truncate px-space-sm">Cooking Step Guide Modal</h1><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full relative">
+<!-- Backdrop Simulated Parent View (Step 5: 頂級肋眼牛排切片擺盤) -->
+<div class="relative w-full opacity-40 filter blur-[2px] pointer-events-none select-none px-margin pb-24">
+<!-- Step Progress Ribbon -->
+<div class="flex items-center justify-between py-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-sm text-label-sm">✓</span>
+<span class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-sm text-label-sm">✓</span>
+<span class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-sm text-label-sm">✓</span>
+<span class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-sm text-label-sm">✓</span>
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm font-bold">5</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">步驟 5 / 共 5 步</span>
+</div>
+<!-- Background Step Header -->
+<div class="mb-space-md">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Final Climax</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">頂級肋眼牛排切片擺盤</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">靜置充分的厚切牛排，逆紋切片維持柔嫩多汁最佳口感。</p>
+</div>
+<!-- Background Image Mockup -->
+<div class="w-full h-52 rounded-xl overflow-hidden relative shadow-md mb-space-md">
+<img class="w-full h-full object-cover" data-alt="Close-up of perfectly seared medium-rare ribeye steak being carved into tender slices on a rustic acacia wood board, revealing a glowing pink center with savory juices pooling into deep wooden grooves." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKqkmgxsV7QXFRKyRNPgq0jqK6EZ2n7GfBsAVf8N_T-4ZeSTcIisVfnS8IN7M1xBsN2EmLPaOyw1sM38MYnX7kqSJabjFY9y6fh-FQTUktTtqV8F6wZBnRP8VvuLoKEsPPyxWwVCLSj25I3JH7_4oksnRHvTO9r8iV2OC2Jb2mfTCGwiE433LOAOApAGjqpSNpoHrtTlQs3vPBaVy66LZ4yzgnMYGPvzuNFURxn9Rj"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent flex items-end p-space-md">
+<span class="text-white font-label-md text-label-md bg-black/40 backdrop-blur-md px-3 py-1 rounded-full">刀工厚度建議：1.2 ~ 1.5 cm</span>
+</div>
+</div>
+<div class="p-space-md bg-surface-container rounded-xl">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">專用器具裝備清單</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">熟食專用凹槽砧板、主廚牛排分切刀、海鹽研磨罐</p>
+</div>
+</div>
+<!-- Modal Scrim Dim Overlay -->
+<div class="fixed inset-0 bg-on-surface/40 backdrop-blur-sm z-30 transition-opacity"></div>
+<!-- Interactive Slide-up Bottom Sheet Modal -->
+<div class="relative z-40 bg-surface-container-lowest rounded-t-[28px] shadow-[0_-8px_32px_rgba(30,24,18,0.14)] -mt-20 flex flex-col transition-transform duration-300" id="carving-board-drawer">
+<!-- Drag Handle & Modal Top Navigation -->
+<div class="pt-3 pb-2 px-margin flex flex-col items-center relative">
+<div class="w-12 h-1.5 rounded-full bg-surface-dim hover:bg-outline-variant cursor-grab active:cursor-grabbing mb-3 transition-colors"></div>
+<!-- Close Button -->
+<button aria-label="關閉砧板指南" class="absolute top-3 right-space-md w-9 h-9 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface flex items-center justify-center transition-colors" onclick="document.getElementById('carving-board-drawer').classList.toggle('translate-y-full')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<!-- Badge -->
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed mb-2">
+<span class="text-sm">🪵</span>
+<span class="font-label-sm text-label-sm font-semibold">步驟 5 靈魂載體 · 鮮甜肉汁零流失保證</span>
+</div>
+<!-- Main Title & Subtitle -->
+<h2 class="font-headline-lg text-headline-lg text-on-surface text-center font-bold tracking-tight">熟食凹槽砧板 45×30cm</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center mt-1">深導流槽相思木 / 楓木熟食專用雕刻砧板 (Carving Board)</p>
+</div>
+<!-- Rich Hero Visual Spotlight inside Modal -->
+<div class="px-margin pt-2 pb-space-sm">
+<div class="relative w-full h-44 rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Artisanal deep-grooved acacia hardwood carving board on a sunlit warm culinary kitchen counter, showing glistening amber pan juices flowing seamlessly along the polished perimeter channel into a corner reservoir." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfbQqxkH3veiKzUUFZuUwMhbo6JKG7DjPP9mVviw8URMpLcI3A7yp95q8V8W4XleJtApXPluAQw9mNDU-hr9nPpO358s-XSXwB-wDuOAhUZhr1Fp7PRXDgVp8QRaajrS9pxh6yitkc6klBDfOy8kYGlCbHbTUoWSU72ef3Qyhl5Gw7hWChrf3C8vdXzrAV9k0inmaIF3YYxyymJYZmgKcWuWee2-WNKI-FXQlnLH_z"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end justify-between p-3 text-white">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+<span class="font-label-sm text-label-sm tracking-wide">超深 12mm 環形防溢坡度</span>
+</div>
+<span class="bg-secondary text-on-secondary px-2.5 py-0.5 rounded-full font-label-sm text-label-sm">專業肉品雕刻標準</span>
+</div>
+</div>
+</div>
+<!-- Content Body Sections (Scrollable Area) -->
+<div class="px-margin space-y-space-lg pt-space-xs pb-32">
+<!-- 1. Core Specifications Grid (2x2 Grid) -->
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">architecture</span>
+            專業規格構造
+          </h3>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-container px-2 py-0.5 rounded-full">主廚級配置</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Spec Item 1 -->
+<div class="p-3.5 bg-surface-container-low rounded-xl flex flex-col justify-between">
+<div class="flex items-center gap-2 text-primary mb-1.5">
+<span class="text-lg">🪵</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">材質首選</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">天然相思木 / 硬楓木<br/><span class="text-secondary font-medium">溫潤不傷刀刃、天然抑菌</span></p>
+</div>
+<!-- Spec Item 2 -->
+<div class="p-3.5 bg-surface-container-low rounded-xl flex flex-col justify-between">
+<div class="flex items-center gap-2 text-primary mb-1.5">
+<span class="text-lg">🌊</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">凹槽容量</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">容納 150~200 ml<br/><span class="text-secondary font-medium">超深防溢溝槽極限承接</span></p>
+</div>
+<!-- Spec Item 3 -->
+<div class="p-3.5 bg-surface-container-low rounded-xl flex flex-col justify-between">
+<div class="flex items-center gap-2 text-primary mb-1.5">
+<span class="text-lg">📏</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">尺寸規格</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">45 × 30 × 3 cm<br/><span class="text-secondary font-medium">穩健大器，切肉順暢不卡刀</span></p>
+</div>
+<!-- Spec Item 4 -->
+<div class="p-3.5 bg-surface-container-low rounded-xl flex flex-col justify-between">
+<div class="flex items-center gap-2 text-primary mb-1.5">
+<span class="text-lg">🛡️</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">安全認證</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">食品級天然蜂蠟油封<br/><span class="text-secondary font-medium">物理深層防水、抗異味浸染</span></p>
+</div>
+</div>
+</div>
+<!-- 2. Science & Flavor: Why Deep Groove is Vital? (Comparison Cards) -->
+<div class="space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">science</span>
+          科學與美味原理：為什麼深槽必不可少？
+        </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">頂級厚切肋眼在分切刀刃劃下的瞬間，內部溫度與纖維回彈會自然釋放肉汁精華，砧板結構決定了這盤牛排的成敗：</p>
+<!-- Comparison Group -->
+<div class="space-y-space-sm pt-1">
+<!-- Flat Board (Bad) -->
+<div class="p-space-md bg-error-container/40 rounded-xl relative overflow-hidden">
+<div class="flex items-start gap-2.5">
+<div class="w-7 h-7 rounded-full bg-error text-on-error flex items-center justify-center font-bold text-sm flex-shrink-0 mt-0.5">✕</div>
+<div class="flex-1">
+<span class="font-label-lg text-label-lg text-error font-bold">一般平面無槽砧板 (Flat Board)</span>
+<p class="font-body-sm text-body-sm text-on-surface mt-1 leading-relaxed">
+                  厚切肋眼切開時釋出的 <strong class="text-error font-semibold">30~50ml</strong> 珍貴鮮甜肉汁會瞬間漫溢流出邊緣，弄髒流理台極難清理，且香草奶油融合的原汁白白蒸發流失！
+                </p>
+</div>
+</div>
+</div>
+<!-- Deep Groove Board (Good) -->
+<div class="p-space-md bg-secondary-fixed/30 rounded-xl relative overflow-hidden">
+<div class="flex items-start gap-2.5">
+<div class="w-7 h-7 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-sm flex-shrink-0 mt-0.5">✓</div>
+<div class="flex-1">
+<span class="font-label-lg text-label-lg text-secondary font-bold">專用環形深導流槽 (Deep Juice Groove)</span>
+<p class="font-body-sm text-body-sm text-on-surface mt-1 leading-relaxed">
+                  傾斜 15° 匯流至集汁轉角槽，<strong class="text-secondary font-semibold">100% 完整承接</strong>高溫炙燒與香草奶油融合的琥珀色牛排原汁精華 (Pan Juices)，為最後靈魂回淋做足準備。
+                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 3. Chef's 3 Pro Carving & Dressing Techniques -->
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">restaurant_menu</span>
+            主廚分切與肉汁活用 3 大技法
+          </h3>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Pro Tips</span>
+</div>
+<div class="space-y-2.5">
+<!-- Technique 1 -->
+<div class="p-space-md bg-surface-container rounded-xl flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-lg text-label-lg font-bold flex-shrink-0">1</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">砧板底墊防滑濕布</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+                切肉前砧板底層平鋪一塊微濕廚房毛巾，提供 100% 穩固吸震抓地力，避免切 3.5cm 厚肉時砧板位移造成刀刃滑動危險。
+              </p>
+</div>
+</div>
+<!-- Technique 2 -->
+<div class="p-space-md bg-surface-container rounded-xl flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-lg text-label-lg font-bold flex-shrink-0">2</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">順勢引流傾斜傾倒</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+                切片完畢後，握住砧板外緣握把，將凹槽內聚集的天然精華肉汁，順著倒角導流槽平順傾倒至預熱好的醬汁小盅備用。
+              </p>
+</div>
+</div>
+<!-- Technique 3 -->
+<div class="p-space-md bg-surface-container rounded-xl flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-lg text-label-lg font-bold flex-shrink-0">3</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">黃金回淋 (Pan Juices Dressing)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+                將肉排整齊擺盤後，把收集的純淨肉汁以湯匙重新均勻回淋在每一片粉嫩切片上，晶亮潤澤且香氣立體倍增！
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- 4. Board Care & Hygiene Tips -->
+<div class="p-space-md bg-surface-container-low rounded-xl space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">health_and_safety</span>
+          熟食衛生與砧板保養須知
+        </h3>
+<div class="grid grid-cols-1 gap-2.5 text-on-surface-variant">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-error text-[18px] flex-shrink-0 mt-0.5">do_not_disturb_on</span>
+<div class="font-body-sm text-body-sm">
+<strong class="text-on-surface font-medium">嚴禁生熟混用：</strong>此雕刻砧板僅供出爐熟肉靜置與分切，徹底阻絕生肉生菌交叉感染。
+            </div>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0 mt-0.5">check_circle</span>
+<div class="font-body-sm text-body-sm">
+<strong class="text-on-surface font-medium">溫水海綿清洗：</strong>切忌放入洗碗機烘烤以免變形開裂。溫水洗淨拭乾後豎立陰乾，每兩週薄塗食品級礦物油或天然蜂蠟。
+            </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Floating Action Bottom Bar (Warm Culinary Design System) -->
+<div class="sticky bottom-0 w-full bg-surface-container-lowest/95 backdrop-blur-md p-margin pb-safe shadow-[0_-6px_20px_rgba(30,24,18,0.08)] flex flex-col items-center">
+<!-- Main CTA Button -->
+<button class="w-full h-12 bg-primary text-on-primary font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-2 active:scale-[0.98] transition-transform shadow-md hover:bg-primary-container" onclick="document.getElementById('carving-board-drawer').classList.add('translate-y-full')">
+<span class="material-symbols-outlined text-[20px]">flatware</span>
+<span>我已知曉砧板用法 · 開始擺盤切肉</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<!-- Microcopy Note -->
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center mt-2.5 flex items-center justify-center gap-1">
+<span>💡</span>
+<span>提醒：切肉前請保持砧板表面乾燥，避免水分稀釋焦脆外皮的酥脆度。</span>
+</p>
+</div>
+</div>
+</div></main><script src="../pwa-register.js"></script></body></html>
+

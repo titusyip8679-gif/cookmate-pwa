@@ -1,0 +1,336 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-Hant"><head><meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><title>我的料理手帳</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;min-height:max(884px,100dvh);}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary-container":"#fcfcff","surface-container-low":"#f5f3f0","on-primary-fixed":"#390b00","on-tertiary":"#ffffff","surface-variant":"#e4e2df","inverse-primary":"#ffb59d","outline-variant":"#e1bfb5","secondary-container":"#b6edc2","on-surface":"#1b1c1a","inverse-surface":"#30312f","outline":"#8d7168","tertiary-fixed-dim":"#88ceff","tertiary-container":"#007cb1","on-secondary-fixed":"#00210e","on-background":"#1b1c1a","on-tertiary-fixed":"#001e2f","surface-container-highest":"#e4e2df","secondary-fixed":"#b9efc5","secondary-fixed-dim":"#9dd3aa","on-secondary":"#ffffff","on-primary-container":"#fffbff","surface-dim":"#dbdad7","error":"#ba1a1a","surface-bright":"#fbf9f6","primary":"#a83301","on-error":"#ffffff","surface-container-lowest":"#ffffff","surface":"#fbf9f6","on-secondary-fixed-variant":"#1e5031","on-primary":"#ffffff","secondary":"#376847","surface-container-high":"#eae8e5","on-secondary-container":"#3b6d4b","on-primary-fixed-variant":"#842500","surface-container":"#efeeeb","surface-tint":"#ab3504","on-tertiary-fixed-variant":"#004c6e","primary-fixed":"#ffdbd0","tertiary":"#00628d","error-container":"#ffdad6","primary-fixed-dim":"#ffb59d","inverse-on-surface":"#f2f0ed","tertiary-fixed":"#c8e6ff","primary-container":"#ca4a1c","on-error-container":"#93000a","background":"#fbf9f6","on-surface-variant":"#59413a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-xl":"2rem","space-xs":"0.25rem","gutter":"1rem","space-md":"1rem","space-lg":"1.5rem","margin":"1.25rem"},"fontFamily":{"body-md":["DM Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["DM Sans"],"display-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-lg":["DM Sans"],"label-lg":["Plus Jakarta Sans"]},"fontSize":{"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"label-md":["13px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["15px",{"lineHeight":"20px","fontWeight":"600"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(30,24,18,0.06)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><button aria-label="返回" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors active:scale-95" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">我的料理手帳</h1></div><div class="flex items-center gap-space-xs"><button aria-label="切換視圖或篩選" class="w-11 h-11 flex items-center justify-center rounded-full text-primary hover:bg-primary/10 transition-colors active:scale-95"><span class="material-symbols-outlined text-[22px]">calendar_month</span></button><button aria-label="篩選搜尋" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95"><span class="material-symbols-outlined text-[22px]">tune</span></button></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1"><div class="flex flex-col w-full relative -mx-margin">
+<!-- 底層模擬頁面：料理詳情視圖 (Underlying Recipe Detail Context) -->
+<div class="w-full px-margin pb-24 opacity-60 pointer-events-none select-none">
+<div class="relative w-full h-72 rounded-2xl overflow-hidden shadow-sm mb-space-md">
+<img class="w-full h-full object-cover" data-alt="A macro, mouth-watering overhead shot of a freshly cooked rosemary pan-seared chicken steak sliced neatly on an artisan stoneware plate, golden crispy skin glistening with rendered herb butter, rosemary sprigs and roasted garlic cloves alongside, warm soft ambient culinary lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu48WmJVuCFmwOc2Qi_gDnNiGvad021X-0NGrr_u63XrBM0qAF0wbhAcaeAA5bqzM0NvZktZKE11HIKnK0WgtfCat2iw0Zv9AVi-0E3NORl2qNVWXYSJjsJyXPxzS_7F0mO3TJuzLgYIKwnnpXaLG1HKcOsmBPhqWCQ8AFlBqtKbQi2gQLGwMRGh_MzZ83bhrM0C7uAlzZQDA8tO30uMF-wUMxF56PikoxAk_b3QGE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm shadow-sm mb-1">
+<span class="material-symbols-outlined text-[14px]">restaurant</span> 私房料理紀錄
+        </span>
+<h2 class="font-headline-lg text-headline-lg tracking-tight">香煎迷迭香雞腿排</h2>
+</div>
+</div>
+<!-- 料理摘要數據磚 -->
+<div class="grid grid-cols-3 gap-space-sm mb-space-md">
+<div class="p-3 bg-surface-container rounded-xl flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">烹煮時間</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">25 分鐘</span>
+</div>
+<div class="p-3 bg-surface-container rounded-xl flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">熱量估計</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">420 kcal</span>
+</div>
+<div class="p-3 bg-surface-container rounded-xl flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">當前評分</span>
+<span class="font-headline-sm text-headline-sm text-primary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span> 5.0
+        </span>
+</div>
+</div>
+</div>
+<!-- 背景毛玻璃遮罩 (Backdrop Overlay) -->
+<div class="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm transition-opacity duration-300" id="modal-backdrop"></div>
+<!-- 底部抽屜容器 (Bottom Sheet Container) -->
+<aside aria-labelledby="sheet-title" aria-modal="true" class="fixed bottom-0 left-0 right-0 z-50 max-w-md mx-auto bg-surface-container-lowest rounded-t-[28px] shadow-[0_-8px_32px_rgba(30,24,18,0.18)] max-h-[813px] flex flex-col overflow-hidden pb-safe" role="dialog">
+<!-- 拖曳把手與標題列 (Header) -->
+<div class="pt-3 pb-2 px-margin flex flex-col items-center flex-shrink-0 bg-surface-container-lowest">
+<!-- 拖曳握把 -->
+<div class="w-10 h-1.5 rounded-full bg-surface-variant mb-3"></div>
+<!-- 標題欄列 -->
+<div class="w-full flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<h2 class="font-headline-md text-headline-md text-on-surface truncate" id="sheet-title">
+            編輯評分與心得
+          </h2>
+<p class="font-label-md text-label-md text-on-surface-variant flex items-center gap-1.5 mt-0.5">
+<span class="material-symbols-outlined text-[15px] text-primary">skillet</span>
+<span class="truncate">香煎迷迭香雞腿排 · 2024.10.15</span>
+</p>
+</div>
+<button aria-label="關閉" class="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-full bg-surface-container hover:bg-surface-variant text-on-surface-variant transition-colors active:scale-95" id="btn-close-sheet" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- 抽屜可滾動主體 (Form Content) -->
+<div class="flex-1 overflow-y-auto px-margin py-space-sm space-y-space-lg">
+<!-- 一、成果星級評分 (Interactive Star Rating) -->
+<section class="bg-surface-container-low rounded-2xl p-space-md flex flex-col items-center text-center shadow-sm">
+<span class="font-label-md text-label-md text-on-surface-variant mb-1">本次料理成果總結</span>
+<!-- 互動星星群 -->
+<div aria-label="料理星級評分" class="flex items-center gap-2 my-1" id="star-rating-group" role="radiogroup">
+<button aria-label="1星" class="star-btn text-amber-500 hover:scale-110 active:scale-90 transition-transform p-1 focus:outline-none" data-star="1" type="button">
+<span class="material-symbols-outlined text-[38px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+<button aria-label="2星" class="star-btn text-amber-500 hover:scale-110 active:scale-90 transition-transform p-1 focus:outline-none" data-star="2" type="button">
+<span class="material-symbols-outlined text-[38px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+<button aria-label="3星" class="star-btn text-amber-500 hover:scale-110 active:scale-90 transition-transform p-1 focus:outline-none" data-star="3" type="button">
+<span class="material-symbols-outlined text-[38px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+<button aria-label="4星" class="star-btn text-amber-500 hover:scale-110 active:scale-90 transition-transform p-1 focus:outline-none" data-star="4" type="button">
+<span class="material-symbols-outlined text-[38px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+<button aria-label="5星" class="star-btn text-amber-500 hover:scale-110 active:scale-90 transition-transform p-1 focus:outline-none" data-star="5" type="button">
+<span class="material-symbols-outlined text-[38px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+</div>
+<!-- 評分描述文字 -->
+<div class="mt-1 flex items-center gap-1.5 px-3 py-1 bg-surface-container-lowest rounded-full shadow-sm">
+<span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="rating-feedback">
+            5.0 · 肉汁飽滿，外皮卡滋超脆！（完美滿分）
+          </span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1.5 opacity-80">
+          點擊星星可快速切換評分等級
+        </p>
+</section>
+<!-- 二、風味與心得標籤 (Flavor & Impression Tags) -->
+<section class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">local_offer</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">風味與心得標籤</h3>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-medium" id="tag-counter">
+            已選 4/8
+          </span>
+</div>
+<!-- 標籤集合雲 -->
+<div class="flex flex-wrap gap-2 pt-1" id="tag-cloud">
+<!-- 已選標籤 (Selected Active Tags) -->
+<button class="tag-item active-tag group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm transition-all active:scale-95" data-tag-name="外脆內嫩" type="button">
+<span>🍗 外脆內嫩</span>
+<span class="material-symbols-outlined text-[16px] opacity-70 group-hover:opacity-100">close</span>
+</button>
+<button class="tag-item active-tag group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm transition-all active:scale-95" data-tag-name="香草濃郁" type="button">
+<span>🌿 香草濃郁</span>
+<span class="material-symbols-outlined text-[16px] opacity-70 group-hover:opacity-100">close</span>
+</button>
+<button class="tag-item active-tag group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm transition-all active:scale-95" data-tag-name="火候完美" type="button">
+<span>🔥 火候完美</span>
+<span class="material-symbols-outlined text-[16px] opacity-70 group-hover:opacity-100">close</span>
+</button>
+<button class="tag-item active-tag group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm transition-all active:scale-95" data-tag-name="回購必煮" type="button">
+<span>🔁 回購必煮</span>
+<span class="material-symbols-outlined text-[16px] opacity-70 group-hover:opacity-100">close</span>
+</button>
+<!-- 推薦待選標籤 (Suggested Unselected Tags) -->
+<button class="tag-item inactive-tag inline-flex items-center gap-1 px-3 py-2 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all active:scale-95" data-tag-name="新手零失敗" type="button">
+<span class="material-symbols-outlined text-[15px] text-secondary">add</span>
+<span>👏 新手零失敗</span>
+</button>
+<button class="tag-item inactive-tag inline-flex items-center gap-1 px-3 py-2 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all active:scale-95" data-tag-name="絕配搭酒" type="button">
+<span class="material-symbols-outlined text-[15px] text-secondary">add</span>
+<span>🍷 絕配搭酒</span>
+</button>
+<button class="tag-item inactive-tag inline-flex items-center gap-1 px-3 py-2 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all active:scale-95" data-tag-name="快速省時" type="button">
+<span class="material-symbols-outlined text-[15px] text-secondary">add</span>
+<span>⏱️ 快速省時</span>
+</button>
+<button class="tag-item inactive-tag inline-flex items-center gap-1 px-3 py-2 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all active:scale-95" data-tag-name="超下飯" type="button">
+<span class="material-symbols-outlined text-[15px] text-secondary">add</span>
+<span>🍚 超下飯</span>
+</button>
+<!-- 新增自訂標籤按鈕 -->
+<button class="inline-flex items-center gap-1 px-3 py-2 rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md transition-all active:scale-95" id="btn-custom-tag" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>新增自訂標籤</span>
+</button>
+</div>
+</section>
+<!-- 三、主廚心得手記 (Chef Notes Textarea) -->
+<section class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">edit_document</span>
+<label class="font-headline-sm text-headline-sm text-on-surface" for="chef-notes">主廚心得手記</label>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span> 靈感記錄中
+          </span>
+</div>
+<div class="relative bg-surface-container-low rounded-2xl p-space-md focus-within:bg-surface-container-lowest transition-colors shadow-sm">
+<textarea class="w-full bg-transparent text-on-surface font-body-md text-body-md leading-relaxed outline-none resize-none placeholder:text-on-surface-variant/50" id="chef-notes" maxlength="300" placeholder="紀錄油溫細節、調味微調或這道菜給你的感動..." rows="4">第一次用冷鍋下雞皮逼油的方法，真的完全不用額外放油！迷迭香和奶油淋油香氣絕了，外皮卡滋超脆、切開肉汁直接爆出來，起鍋靜置3分鐘後切塊，家人全部搶光光～</textarea>
+<div class="flex items-center justify-between pt-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant/70 italic">※ 將自動同步至個人料理歷程</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium" id="char-counter">88 / 300 字</span>
+</div>
+</div>
+<!-- 社群動態同步開關 -->
+<div class="flex items-center justify-between p-3.5 bg-surface-container rounded-xl mt-2">
+<div class="flex items-center gap-2.5 min-w-0 pr-2">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">public</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">公開至個人廚藝牆與動態</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant truncate">與其他料理同好分享烹調私房撇步</p>
+</div>
+</div>
+<!-- Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+<input checked="" class="sr-only peer" id="public-toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</section>
+</div>
+<!-- 四、底部固定操作列 (Action Footer) -->
+<div class="p-margin bg-surface-container-lowest flex items-center gap-space-sm flex-shrink-0 shadow-[0_-4px_20px_rgba(30,24,18,0.06)]">
+<!-- 次要按鈕：取消 -->
+<button class="flex-1 h-12 rounded-xl bg-surface-container hover:bg-surface-variant text-on-surface font-label-lg text-label-lg flex items-center justify-center transition-all active:scale-98" id="btn-cancel" type="button">
+        取消編輯
+      </button>
+<!-- 主要按鈕：儲存變更 -->
+<button class="flex-[2] h-12 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-1.5 shadow-[0_4px_16px_rgba(168,51,1,0.25)] transition-all active:scale-98" id="btn-save" type="button">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>儲存變更</span>
+</button>
+</div>
+</aside>
+<!-- 互動腳本：微互動與星級切換 -->
+<script>
+    (function() {
+      const starBtns = document.querySelectorAll('.star-btn');
+      const feedback = document.getElementById('rating-feedback');
+      const textarea = document.getElementById('chef-notes');
+      const charCounter = document.getElementById('char-counter');
+      const tagCloud = document.getElementById('tag-cloud');
+      const tagCounter = document.getElementById('tag-counter');
+      const closeBtn = document.getElementById('btn-close-sheet');
+      const cancelBtn = document.getElementById('btn-cancel');
+      const saveBtn = document.getElementById('btn-save');
+      const backdrop = document.getElementById('modal-backdrop');
+
+      const ratingTexts = {
+        1: '1.0 · 烹調失誤，還有很大的進步空間',
+        2: '2.0 · 口感尚可，火候需再加強調整',
+        3: '3.0 · 家常及格水準，味道中規中矩',
+        4: '4.0 · 相當美味！外皮酥脆香氣迷人',
+        5: '5.0 · 肉汁飽滿，外皮卡滋超脆！（完美滿分）'
+      };
+
+      // 星級評分點擊切換
+      starBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = parseInt(btn.dataset.star, 10);
+          starBtns.forEach(s => {
+            const sVal = parseInt(s.dataset.star, 10);
+            const icon = s.querySelector('.material-symbols-outlined');
+            if (sVal <= val) {
+              s.classList.remove('text-surface-variant');
+              s.classList.add('text-amber-500');
+              icon.style.fontVariationSettings = "'FILL' 1";
+            } else {
+              s.classList.remove('text-amber-500');
+              s.classList.add('text-surface-variant');
+              icon.style.fontVariationSettings = "'FILL' 0";
+            }
+          });
+          if (feedback) {
+            feedback.textContent = ratingTexts[val] || `${val}.0 成果評分`;
+          }
+        });
+      });
+
+      // 字數計數器同步
+      if (textarea && charCounter) {
+        textarea.addEventListener('input', () => {
+          const len = textarea.value.length;
+          charCounter.textContent = `${len} / 300 字`;
+        });
+      }
+
+      // 標籤選取狀態切換
+      function updateTagCount() {
+        const activeTags = tagCloud.querySelectorAll('.active-tag');
+        if (tagCounter) {
+          tagCounter.textContent = `已選 ${activeTags.length}/8`;
+        }
+      }
+
+      tagCloud.addEventListener('click', (e) => {
+        const tag = e.target.closest('.tag-item');
+        if (!tag) return;
+
+        if (tag.classList.contains('active-tag')) {
+          // 轉為未選狀態
+          tag.classList.remove('active-tag', 'bg-secondary-container', 'text-on-secondary-container', 'shadow-sm');
+          tag.classList.add('inactive-tag', 'bg-surface-container-low', 'hover:bg-surface-container', 'text-on-surface-variant');
+          const closeIcon = tag.querySelector('.material-symbols-outlined');
+          if (closeIcon) {
+            closeIcon.textContent = 'add';
+            closeIcon.classList.remove('opacity-70', 'group-hover:opacity-100');
+            closeIcon.classList.add('text-secondary', 'text-[15px]');
+          }
+        } else if (tag.classList.contains('inactive-tag')) {
+          const currentActive = tagCloud.querySelectorAll('.active-tag').length;
+          if (currentActive >= 8) {
+            alert('最多可選擇 8 個心得標籤');
+            return;
+          }
+          // 轉為選中狀態
+          tag.classList.remove('inactive-tag', 'bg-surface-container-low', 'hover:bg-surface-container', 'text-on-surface-variant');
+          tag.classList.add('active-tag', 'bg-secondary-container', 'text-on-secondary-container', 'shadow-sm');
+          const addIcon = tag.querySelector('.material-symbols-outlined');
+          if (addIcon) {
+            addIcon.textContent = 'close';
+            addIcon.classList.remove('text-secondary');
+            addIcon.classList.add('opacity-70', 'text-[16px]');
+          }
+        }
+        updateTagCount();
+      });
+
+      // 儲存或關閉按鈕回饋
+      const closeAction = () => {
+        const sheet = document.querySelector('aside');
+        if (sheet && backdrop) {
+          sheet.style.transform = 'translateY(100%)';
+          sheet.style.transition = 'transform 0.25s ease-out';
+          backdrop.style.opacity = '0';
+          setTimeout(() => {
+            window.history.back();
+          }, 240);
+        }
+      };
+
+      if (closeBtn) closeBtn.addEventListener('click', closeAction);
+      if (cancelBtn) cancelBtn.addEventListener('click', closeAction);
+      if (backdrop) backdrop.addEventListener('click', closeAction);
+
+      if (saveBtn) {
+        saveBtn.addEventListener('click', () => {
+          saveBtn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">sync</span> <span>儲存中...</span>';
+          setTimeout(() => {
+            closeAction();
+          }, 450);
+        });
+      }
+    })();
+  </script>
+</div></main><script src="../pwa-register.js"></script></body></html>
+

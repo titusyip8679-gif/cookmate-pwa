@@ -1,0 +1,405 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="mobile_stack" name="shell-type"/>
+<title>步驟教學 (步驟 3)   倒入番茄與雞肉慢燉</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        width: 100vw;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+      .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      .pt-safe {
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      main > :first-child {
+        margin-top: 0 !important;
+      }
+      main > :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-container": "#ca4a1c",
+            "on-surface-variant": "#59413a",
+            "secondary-fixed-dim": "#9dd3aa",
+            "on-secondary-container": "#3b6d4b",
+            "surface-bright": "#fbf9f6",
+            "primary-fixed-dim": "#ffb59d",
+            "tertiary-fixed-dim": "#88ceff",
+            "on-primary-fixed": "#390b00",
+            "outline": "#8d7168",
+            "on-tertiary-fixed-variant": "#004c6e",
+            "surface-container-highest": "#e4e2df",
+            "error": "#ba1a1a",
+            "secondary-container": "#b6edc2",
+            "inverse-on-surface": "#f2f0ed",
+            "surface": "#fbf9f6",
+            "on-secondary-fixed": "#00210e",
+            "surface-dim": "#dbdad7",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed-variant": "#1e5031",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-container": "#fffbff",
+            "surface-container": "#efeeeb",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "outline-variant": "#e1bfb5",
+            "tertiary": "#00628d",
+            "tertiary-container": "#007cb1",
+            "on-surface": "#1b1c1a",
+            "inverse-surface": "#30312f",
+            "on-background": "#1b1c1a",
+            "primary-fixed": "#ffdbd0",
+            "on-primary-fixed-variant": "#842500",
+            "on-tertiary-fixed": "#001e2f",
+            "secondary": "#376847",
+            "surface-container-high": "#eae8e5",
+            "on-tertiary-container": "#fcfcff",
+            "inverse-primary": "#ffb59d",
+            "surface-variant": "#e4e2df",
+            "primary": "#a83301",
+            "surface-tint": "#ab3504",
+            "on-error": "#ffffff",
+            "error-container": "#ffdad6",
+            "surface-container-low": "#f5f3f0",
+            "background": "#fbf9f6",
+            "secondary-fixed": "#b9efc5",
+            "tertiary-fixed": "#c8e6ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-sm": ["DM Sans"],
+            "body-md": ["DM Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-lg": ["DM Sans"]
+          },
+          "fontSize": {
+            "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+            "label-lg": ["15px", {"lineHeight": "20px", "fontWeight": "600"}],
+            "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+            "label-md": ["13px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen">
+<header class="fixed top-0 w-full z-40 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(30,24,18,0.06)]">
+<div class="h-16 px-margin flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<button aria-label="返回" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors shrink-0" onclick="history.back()">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm text-on-surface truncate">步驟教學 (步驟 3)   倒入番茄與雞肉慢燉</h1>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="收藏食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[22px]">bookmark</span>
+</button>
+<button aria-label="分享食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[22px]">share</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1"><div class="flex flex-col w-full relative -mx-margin px-0 select-none">
+<!-- Dimmed & Soft-Blurred Background: Step 4 French Ratatouille Braiser In Progress -->
+<div class="relative w-full px-margin opacity-40 blur-[2px] pointer-events-none transition-all">
+<!-- Mini Step Context -->
+<div class="flex items-center justify-between py-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm uppercase tracking-wider">Step 4 / 5</span>
+<span class="font-label-md text-label-md text-on-surface">普羅旺斯燉雞收汁</span>
+</div>
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-secondary text-on-secondary font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[16px]">timer</span>
+<span class="font-mono tracking-tight font-bold">03:00</span>
+</div>
+</div>
+<!-- Background Step Hero Visual Inspired by the French Braiser with Baguette -->
+<div class="relative w-full h-56 rounded-2xl overflow-hidden shadow-md mb-space-md">
+<img class="w-full h-full object-cover" data-alt="Overhead rustic wooden table flatlay of sizzling Provencal chicken ratatouille in a vibrant cherry red Staub cast-iron braiser, surrounded by crisp sliced artisanal baguette on a wooden cutting board, fresh sprigs of basil and thyme, and candlelit wine glass." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb2pmUbMEL2WHXfweRUqvkSNMfOwZlDG1nnIjpUwn2WMWggYseOIBrhK8awdBmw3Url9ZtYe3BRFARGdYsQuowG3Lixxj4qhorMI4EGBqyQq7M2Ev0gnZz4U-nXWjOnVYl3bb-aZ2vw54bXyzNEPpE_wuS3BG5pK6sp27wQDCyte21ttXthqALq070_F4UKJpZZxqqDENuAWgsZECKaZe2nA3dUVvt4lNsnyuP4ISH"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute bottom-3 left-4 right-4 text-white">
+<p class="font-headline-sm text-headline-sm font-bold drop-shadow">即將完成燉煮 · 準備原鍋端上桌</p>
+<p class="font-body-sm text-body-sm text-white/90">開蓋收汁使湯汁濃郁包裹每塊金黃多汁雞腿肉</p>
+</div>
+</div>
+<!-- Passive Step Action Card -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm mb-4">
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+        請戴好防燙隔熱手套，移開鍋蓋讓新鮮羅勒香氣四溢。在端起整鍋前，必須預先將鍋墊置於木桌正中央...
+      </p>
+</div>
+</div>
+<!-- Warm Dark Scrim Layer for Modal Depth -->
+<div class="fixed inset-0 bg-black/45 backdrop-blur-[3px] z-50 transition-opacity duration-300"></div>
+<!-- The Active Bottom Sheet Drawer Component -->
+<div class="fixed inset-x-0 bottom-0 z-50 max-w-xl mx-auto flex flex-col max-h-[777px] rounded-t-[28px] bg-surface-bright shadow-[0_-12px_40px_rgba(30,24,18,0.22)] overflow-hidden animate-[slideUp_0.35s_cubic-bezier(0.16,1,0.3,1)]">
+<!-- Top Drag Handle & Fixed Header Bar -->
+<div class="relative pt-3 pb-2 px-margin flex flex-col items-center shrink-0 bg-surface-bright">
+<div class="w-11 h-1.5 rounded-full bg-surface-container-highest cursor-grab active:cursor-grabbing mb-2"></div>
+<!-- Close Button Top Right -->
+<button aria-label="關閉說明" class="absolute top-3 right-4 w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:bg-surface-container-highest active:scale-95 transition-all" onclick="history.back()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<!-- Cookware Identification Card Header -->
+<div class="w-full flex items-start gap-3.5 pt-1 pb-2">
+<div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">table_restaurant</span>
+</div>
+<div class="flex-1 min-w-0 pr-8">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate">厚實防燙木餐墊 / 隔熱鍋墊</h2>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant truncate mt-0.5">Solid Acacia &amp; Oak · 普羅旺斯原鍋上桌靈魂伴侶</p>
+</div>
+</div>
+<!-- Feature Pill Badges -->
+<div class="w-full flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-1 pb-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-fixed-variant font-label-sm text-label-sm whitespace-nowrap shadow-xs">
+<span class="material-symbols-outlined text-[13px]">shield</span>
+          耐高溫 280°C 隔熱
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm whitespace-nowrap shadow-xs">
+<span class="material-symbols-outlined text-[13px]">forest</span>
+          2.5cm 加厚天然原木
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-[13px]">lock</span>
+          凹槽穩固防滑防燙
+        </span>
+</div>
+</div>
+<!-- Scrollable Drawer Body Content -->
+<div class="overflow-y-auto px-margin pt-2 pb-6 space-y-5 no-scrollbar">
+<!-- Product Spotlight Card: Trivet Craftsmanship Visual -->
+<div class="relative w-full h-40 rounded-2xl overflow-hidden shadow-sm bg-surface-container-low flex items-center">
+<img class="w-full h-full object-cover" data-alt="Extreme close-up shot of an artisanal thick round solid acacia wood pot coaster with subtle grooved heat dissipation concentric rings, resting on a rustic timber tabletop alongside fresh rosemary twigs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaEaLWVDNcsbvXEREV9xzSpvWKAAZVh86LTI8UCwv40_YYikq5Zsk_RyIuoCQJQ3mpdN760EXDvT8hUxVOvqjyHmjFhlGoQcPDgtLoADMxvGlapxvK8nrGXq4Gte89yOm4xb_cHYciuCj7E03rm4R76NWF7okXypDF-A_cM9FHstd1m84jguyAiaLw-H9HLv-8ZMDYcPs1MsdUb492-iBb91R9kYMUO2Iuqyag0Ppf"/>
+<div class="absolute inset-0 bg-gradient-to-r from-on-surface/85 via-on-surface/50 to-transparent flex items-center">
+<div class="p-4 max-w-[70%] text-surface">
+<span class="px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold uppercase">Cast Iron Companion</span>
+<p class="font-headline-sm text-headline-sm font-bold mt-1 text-white leading-tight">洋槐厚切 · 熱烈共饗</p>
+<p class="font-body-sm text-body-sm text-white/90 mt-1">天然多孔木質纖維，高溫鑄鐵上桌不傷漆面</p>
+</div>
+</div>
+</div>
+<!-- Section 1: 為什麼原鍋上桌非加厚木餐墊不可？ -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center gap-2 mb-3.5">
+<div class="w-7 h-7 rounded-xl bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">為什麼原鍋上桌非「加厚木餐墊」不可？</h3>
+</div>
+<div class="space-y-3.5">
+<!-- Benefit 1 -->
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-low/70">
+<div class="w-8 h-8 rounded-full bg-error-container text-on-error-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">local_fire_department</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">阻隔 200°C+ 鑄鐵高溫，終結桌面燙白燙裂</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+                剛離火的鑄鐵淺鍋底溫高達 220°C，薄布或塑膠墊會瞬間碳化或熔化；2.5cm 天然洋槐木具備天然微孔隔熱層，能徹底阻絕熱傳導，細膩守護實木與大理石餐桌。
+              </p>
+</div>
+</div>
+<!-- Benefit 2 -->
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-low/70">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-fixed-variant flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">adjust</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">雙重防滑與凹槽穩固，防止盛湯時重心滑移</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+                木墊表面具備微凹同心圓防滑槽，能完美嵌合金屬鍋底外緣圈。餐桌上眾人勺取燉雞與濃郁番茄湯汁時，鍋體安穩如磐石，絕不傾側。
+              </p>
+</div>
+</div>
+<!-- Benefit 3 -->
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-low/70">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">restaurant</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">營造南法鄉村原鍋上桌的儀式感</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+                粗獷天然木質紋理與烈豔紅琺瑯鑄鐵鍋形成絕妙溫馨對比。免去分裝降溫與多洗碗盤的繁複，每一口都保有熱氣騰騰的幸福鍋氣。
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: 主廚餐桌防燙 4 大實戰心法 -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center gap-2 mb-3">
+<div class="w-7 h-7 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[16px]">lightbulb</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">主廚餐桌防燙 4 大實戰心法</h3>
+</div>
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Rule 1 -->
+<div class="p-3 rounded-xl bg-surface-container-low flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+<div class="flex-1 min-w-0">
+<p class="font-label-lg text-label-lg font-bold text-on-surface">預先就位律（切忌單手找墊）</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">端鍋離火前，務必先將木餐墊平穩放置在餐桌中央預定位置，嚴禁端著滾燙沈重的鑄鐵鍋到處找尋鍋墊。</p>
+</div>
+</div>
+<!-- Rule 2 -->
+<div class="p-3 rounded-xl bg-surface-container-low flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+<div class="flex-1 min-w-0">
+<p class="font-label-lg text-label-lg font-bold text-on-surface">水平輕放勿拖拽</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">雙手戴緊厚防燙手套，水平將鍋底對準木墊凹槽正中央平穩落下，切勿在木墊表面暴力拖拽推拉鍋身。</p>
+</div>
+</div>
+<!-- Rule 3 -->
+<div class="p-3 rounded-xl bg-surface-container-low flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+<div class="flex-1 min-w-0">
+<p class="font-label-lg text-label-lg font-bold text-on-surface">底部通風微抬升</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">合格厚木墊底部配有矽膠或軟木微墊腳，離桌架高 3mm 形成空氣流通層，避免熱氣蓄積產生白霧水痕。</p>
+</div>
+</div>
+<!-- Rule 4 -->
+<div class="p-3 rounded-xl bg-surface-container-low flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
+<div class="flex-1 min-w-0">
+<p class="font-label-lg text-label-lg font-bold text-on-surface">遠離兒童手臂伸手區</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">原鍋上桌時將木墊置於餐桌中心島區，保持至少 30cm 安全距離，並提醒同桌家人鍋耳極燙切勿觸碰。</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: 木餐墊日常清潔與保養 3 要則 -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center gap-2 mb-3">
+<div class="w-7 h-7 rounded-xl bg-surface-container-high flex items-center justify-center text-on-surface-variant shrink-0">
+<span class="material-symbols-outlined text-[16px]">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">原木鍋墊日常清潔與保養 3 要則</h3>
+</div>
+<div class="grid grid-cols-3 gap-2.5 text-center">
+<!-- Tip 1 -->
+<div class="p-3 rounded-xl bg-surface-container-low flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-error-container text-on-error-container flex items-center justify-center mb-1.5">
+<span class="material-symbols-outlined text-[18px]">wash</span>
+</div>
+<p class="font-label-md text-label-md font-bold text-on-surface">忌水浸泡</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">沾醬立即微濕布拭淨，絕不可泡水以防翹裂。</p>
+</div>
+<!-- Tip 2 -->
+<div class="p-3 rounded-xl bg-surface-container-low flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-fixed-variant flex items-center justify-center mb-1.5">
+<span class="material-symbols-outlined text-[18px]">air</span>
+</div>
+<p class="font-label-md text-label-md font-bold text-on-surface">通風立放</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">洗淨擦乾後垂直陰乾，阻絕潮濕霉菌斑點。</p>
+</div>
+<!-- Tip 3 -->
+<div class="p-3 rounded-xl bg-surface-container-low flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed-variant flex items-center justify-center mb-1.5">
+<span class="material-symbols-outlined text-[18px]">sanitizer</span>
+</div>
+<p class="font-label-md text-label-md font-bold text-on-surface">定期抹油</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">月抹食用木蠟油或亞麻仁油，鎖住原木溫潤。</p>
+</div>
+</div>
+</div>
+<!-- Chef's Note Quote Callout -->
+<div class="flex items-center gap-3 p-3.5 rounded-2xl bg-secondary-container/40 text-on-secondary-fixed-variant shadow-xs">
+<span class="material-symbols-outlined text-[24px] text-secondary shrink-0">soup_kitchen</span>
+<p class="font-body-sm text-body-sm font-medium">
+          「先放好木墊再端鍋，南法原鍋上桌既優雅又安心！」——普羅旺斯家庭餐桌美味的秘訣就是不慌不忙。
+        </p>
+</div>
+</div>
+<!-- Sticky Bottom CTA Section -->
+<div class="p-space-md bg-surface-bright/95 backdrop-blur-md shadow-[0_-4px_16px_rgba(30,24,18,0.06)] shrink-0 flex flex-col items-center gap-2">
+<button class="w-full h-12 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md hover:bg-primary-container active:scale-[0.98] transition-all" onclick="history.back()">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>我已掌握餐桌隔熱要訣 · 返回收汁步驟</span>
+</button>
+<p class="font-label-sm text-label-sm text-on-surface-variant/80 text-center">
+        點擊確認或滑動手柄即可關閉本彈窗
+      </p>
+</div>
+</div>
+</div></main>
+<script src="../pwa-register.js"></script></body></html>
+

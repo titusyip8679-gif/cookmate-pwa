@@ -1,0 +1,260 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-TW"><head><meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-surface": "#1b1c1a", "surface-container-low": "#f5f3f0", "on-secondary": "#ffffff", "on-error-container": "#93000a", "surface": "#fbf9f6", "inverse-primary": "#ffb59d", "inverse-surface": "#30312f", "error": "#ba1a1a", "secondary-container": "#b6edc2", "primary-fixed-dim": "#ffb59d", "on-surface-variant": "#59413a", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "on-primary-fixed-variant": "#842500", "on-tertiary-container": "#fcfcff", "on-tertiary-fixed-variant": "#004c6e", "on-secondary-fixed-variant": "#1e5031", "secondary-fixed": "#b9efc5", "outline": "#8d7168", "on-tertiary-fixed": "#001e2f", "tertiary-fixed-dim": "#88ceff", "on-background": "#1b1c1a", "tertiary": "#00628d", "error-container": "#ffdad6", "surface-container-high": "#eae8e5", "surface-dim": "#dbdad7", "on-primary-fixed": "#390b00", "surface-container-highest": "#e4e2df", "inverse-on-surface": "#f2f0ed", "on-primary-container": "#fffbff", "primary": "#a83301", "on-error": "#ffffff", "background": "#fbf9f6", "primary-fixed": "#ffdbd0", "on-secondary-fixed": "#00210e", "secondary-fixed-dim": "#9dd3aa", "surface-bright": "#fbf9f6", "surface-tint": "#ab3504", "tertiary-container": "#007cb1", "secondary": "#376847", "tertiary-fixed": "#c8e6ff", "surface-variant": "#e4e2df", "outline-variant": "#e1bfb5", "on-secondary-container": "#3b6d4b", "on-tertiary": "#ffffff", "surface-container": "#efeeeb", "primary-container": "#ca4a1c" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "1.25rem", "space-xs": "0.25rem", "space-md": "1rem", "gutter": "1rem", "space-xl": "2rem", "space-lg": "1.5rem", "space-sm": "0.5rem" }, "fontFamily": { "label-lg": ["Plus Jakarta Sans"], "body-lg": ["DM Sans"], "body-md": ["DM Sans"], "label-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["DM Sans"] }, "fontSize": { "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(30,24,18,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="返回" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors text-on-surface" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="text-headline-sm font-headline-sm text-on-surface truncate max-w-[200px]">步驟教學 (步驟 3)   起司結塊急救抽屜展開</h1></div><div class="flex items-center gap-space-sm"><button class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant"><span class="material-symbols-outlined text-[20px]">volume_up</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 bg-surface"><div class="flex flex-col w-full relative">
+<!-- Underlying Recipe Screen (Step 3: Cheese Falling into Pan) -->
+<div class="w-full flex flex-col pb-28 opacity-60 pointer-events-none select-none">
+<!-- Recipe Step Header Preview -->
+<div class="px-margin pt-space-md pb-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="bg-primary text-on-primary text-label-sm font-label-sm px-2.5 py-1 rounded-full">步驟 3 / 5</span>
+<span class="text-on-surface-variant text-label-md font-label-md">蒜香奶油白醬義大利麵</span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary text-label-sm font-label-sm bg-secondary-container/50 px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">timer</span>
+<span>02:30</span>
+</div>
+</div>
+<!-- Dish Step Visual Inspiration -->
+<div class="px-margin my-space-xs">
+<div class="relative w-full h-56 rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A sizzling frying pan on a warm wooden kitchen counter with creamy garlic butter spaghetti being showered with freshly grated Parmigiano-Reggiano cheese snow and cracked black pepper, natural morning light, rustic warm culinary aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBSU3PjC71t6P4cZalu-TYQyZSu2hSH42x7ZeXyC5vlVkTtMSGRFUaDjGVZudvvOPfXXAObQ1q_z7yg7VJTK1BIut0IJGuiKRuoQMPSZxNUmEmTuS0ejs2PSyoKHtMz4BNc4hQMfBdG-Jk4TY6Ocu6OCb8yOAQM-jc9KX_jVmPas9q5ie1t19UF2Z-WUlw8sTrU_sPzmLsCwgOGJdEFBjY-GHRJ5hKBQdgv9snisu-"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/70 via-transparent to-transparent flex items-end p-4">
+<p class="text-surface font-headline-sm text-headline-sm">刨入現磨帕瑪森雪花與現磨黑胡椒</p>
+</div>
+</div>
+</div>
+<!-- Active Step Instruction Snippet -->
+<div class="px-margin mt-space-md space-y-space-sm">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<p class="text-on-surface font-body-md text-body-md leading-relaxed">
+          離火後利用鍋內餘溫，分次輕柔撒入帕瑪森起司雪花。迅速以料理夾旋轉麵身，讓乳酪與鍋底澱粉水完美交融乳化...
+        </p>
+</div>
+</div>
+</div>
+<!-- Frosted Dark Backdrop Overlay -->
+<div class="fixed inset-0 z-40 bg-on-surface/60 backdrop-blur-sm transition-opacity duration-300"></div>
+<!-- Slide-up Bottom Sheet Modal Drawer -->
+<div class="fixed inset-x-0 bottom-0 z-50 max-h-[777px] bg-surface-container-lowest rounded-t-[28px] shadow-[0_-8px_32px_rgba(30,24,18,0.18)] flex flex-col overflow-hidden animate-[slideUp_0.35s_cubic-bezier(0.16,1,0.3,1)]">
+<!-- Drag Handle & Top Fixed Header Bar -->
+<div class="pt-3 pb-2 px-margin bg-surface-container-lowest flex flex-col items-center shrink-0">
+<div class="w-12 h-1.5 bg-surface-container-high rounded-full mb-3"></div>
+<div class="w-full flex items-start justify-between gap-space-sm">
+<div class="flex-1 min-w-0">
+<div class="inline-flex items-center gap-1.5 bg-primary-fixed text-on-primary-fixed text-label-sm font-label-sm px-2.5 py-0.5 rounded-full mb-1.5">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<span>起司急救指南 · SOS</span>
+</div>
+<h2 class="text-headline-md font-headline-md text-on-surface leading-tight">
+            起司結塊與砂礫感急救術
+          </h2>
+<p class="text-on-surface-variant font-body-sm text-body-sm mt-1">
+            為什麼起司融化後會結成一坨橡皮糖或沙沙顆粒？教你 3 大主廚挽救絕招！
+          </p>
+</div>
+<button aria-label="關閉急救抽屜" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors shrink-0" onclick="history.back()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Drawer Body -->
+<div class="flex-1 overflow-y-auto px-margin pt-space-xs pb-space-lg space-y-space-lg overscroll-contain">
+<!-- Section 1: Three Diagnoses & Instant Fixes -->
+<section class="space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">三大翻車症狀與即刻救援</h3>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-low px-2 py-0.5 rounded">Quick Fixes</span>
+</div>
+<!-- Card A: Rubber Ball Clump -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary text-label-sm font-label-sm flex items-center justify-center">A</span>
+<h4 class="text-label-lg font-label-lg text-on-surface">結成大橡皮球 / 黏坨狀</h4>
+</div>
+<span class="bg-error-container text-on-error-container text-label-sm font-label-sm px-2 py-0.5 rounded-full">
+              常見高溫燙熟
+            </span>
+</div>
+<!-- Mnemonic Recipe Formula -->
+<div class="bg-surface-container-lowest p-2.5 rounded-lg flex items-center justify-between text-center text-label-sm font-label-sm text-primary">
+<span class="flex-1">【徹底離火】</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">arrow_forward</span>
+<span class="flex-1">【溫煮麵水 1勺】</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">arrow_forward</span>
+<span class="flex-1">【夾子旋轉抽拉】</span>
+</div>
+<!-- Why it happened -->
+<div class="flex items-start gap-2 bg-surface-container-high/60 p-2.5 rounded-lg text-on-surface-variant text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">help_outline</span>
+<span><strong class="text-on-surface font-label-sm">翻車原理：</strong>鍋內溫度高於 70°C，起司中酪蛋白瞬間受熱緊縮變性，把乳脂擠出並凝結成彈性橡膠球。</span>
+</div>
+<!-- Steps Checklist -->
+<div class="space-y-2 pt-1 text-on-surface font-body-sm text-body-sm">
+<div class="flex items-start gap-2">
+<span class="w-5 h-5 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm flex items-center justify-center shrink-0 mt-0.5">1</span>
+<span><strong class="text-on-surface font-label-sm">移離熱源：</strong>立即徹底移離爐火，絕不可繼續加熱。</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="w-5 h-5 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm flex items-center justify-center shrink-0 mt-0.5">2</span>
+<span><strong class="text-on-surface font-label-sm">補澱粉水：</strong>沿鍋邊加入 1~2 湯匙溫熱（非沸騰）高澱粉煮麵水降溫調和。</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="w-5 h-5 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm flex items-center justify-center shrink-0 mt-0.5">3</span>
+<span><strong class="text-on-surface font-label-sm">高空懸攪：</strong>用料理夾夾起麵條懸空劇烈順時針甩拌，利用乳濁澱粉重新打散蛋白質。</span>
+</div>
+</div>
+</div>
+<!-- Card B: Gritty / Grainy -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-primary-container text-on-primary-container text-label-sm font-label-sm flex items-center justify-center">B</span>
+<h4 class="text-label-lg font-label-lg text-on-surface">醬汁充滿粗糙沙粒 / 豆渣感</h4>
+</div>
+<span class="bg-primary-fixed text-on-primary-fixed-variant text-label-sm font-label-sm px-2 py-0.5 rounded-full">
+              油酪分離破乳
+            </span>
+</div>
+<!-- Mnemonic Recipe Formula -->
+<div class="bg-surface-container-lowest p-2.5 rounded-lg flex items-center justify-between text-center text-label-sm font-label-sm text-primary">
+<span class="flex-1">【補冷奶油 5g】</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">arrow_forward</span>
+<span class="flex-1">【狂晃甩鍋 10s】</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">arrow_forward</span>
+<span class="flex-1">【回歸絲絨光澤】</span>
+</div>
+<!-- Why it happened -->
+<div class="flex items-start gap-2 bg-surface-container-high/60 p-2.5 rounded-lg text-on-surface-variant text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">help_outline</span>
+<span><strong class="text-on-surface font-label-sm">翻車原理：</strong>水分過少、油脂過量導致起司固形物缺乏乳液載體而沉澱，或使用含防結塊劑之常溫起司粉。</span>
+</div>
+<!-- Steps Checklist -->
+<div class="space-y-2 pt-1 text-on-surface font-body-sm text-body-sm">
+<div class="flex items-start gap-2">
+<span class="w-5 h-5 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm flex items-center justify-center shrink-0 mt-0.5">1</span>
+<span><strong class="text-on-surface font-label-sm">投冷奶油：</strong>投入一塊約 5g 的冰冷固態無鹽發酵奶油丁。</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="w-5 h-5 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm flex items-center justify-center shrink-0 mt-0.5">2</span>
+<span><strong class="text-on-surface font-label-sm">傾斜波浪翻：</strong>平底鍋離火傾斜 30°，高頻波浪前後翻甩，使低溫水分子快速吸附游離油脂。</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="w-5 h-5 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm flex items-center justify-center shrink-0 mt-0.5">3</span>
+<span><strong class="text-on-surface font-label-sm">絲絨融合：</strong>待沙粒粗糙感被絲滑奶油乳液徹底包裹融合後，立即停止攪拌盛盤。</span>
+</div>
+</div>
+</div>
+<!-- Card C: Sticking & Scorching -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-outline text-surface-container-lowest text-label-sm font-label-sm flex items-center justify-center">C</span>
+<h4 class="text-label-lg font-label-lg text-on-surface">起司沉在鍋底焦化結底</h4>
+</div>
+<span class="bg-secondary-container text-on-secondary-container text-label-sm font-label-sm px-2 py-0.5 rounded-full">
+              底層受熱不均
+            </span>
+</div>
+<!-- Mnemonic Recipe Formula -->
+<div class="bg-surface-container-lowest p-2.5 rounded-lg flex items-center justify-between text-center text-label-sm font-label-sm text-primary">
+<span class="flex-1">【離火 10秒】</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">arrow_forward</span>
+<span class="flex-1">【矽膠鏟輕刮】</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">arrow_forward</span>
+<span class="flex-1">【麵條裹起焦香】</span>
+</div>
+<!-- Steps Checklist -->
+<div class="space-y-1.5 pt-1 text-on-surface font-body-sm text-body-sm">
+<p class="leading-relaxed">
+              起司直接接觸乾燒無水的熾熱鍋底所致。請立即離火，沿鍋邊注入 1 湯勺微溫煮麵水使蒸汽升騰軟化底層，使用耐熱矽膠鏟或軟木匙沿鍋底輕輕推刮，將微融起司混入麵體中，轉化為帶有微焦堅果香氣的獨特風味脆醬！
+            </p>
+</div>
+</div>
+</section>
+<!-- Section 2: Golden Rules of Cheese Melting -->
+<section class="bg-surface-container rounded-xl p-space-md space-y-space-sm">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-[22px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">主廚化雪 3 大黃金鐵律</h3>
+</div>
+<div class="space-y-space-sm">
+<div class="flex items-start gap-3 bg-surface-container-lowest p-3 rounded-lg shadow-sm">
+<span class="w-5 h-5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm flex items-center justify-center shrink-0 mt-0.5 font-bold">1</span>
+<div class="space-y-0.5">
+<p class="text-label-md font-label-md text-on-surface">關火或離火下起司</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">餘溫 55~65°C 是融化起司的最佳溫層，絕不可在滾沸狀態撒起司。</p>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface-container-lowest p-3 rounded-lg shadow-sm">
+<span class="w-5 h-5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm flex items-center justify-center shrink-0 mt-0.5 font-bold">2</span>
+<div class="space-y-0.5">
+<p class="text-label-md font-label-md text-on-surface">現刨極細羽毛雪花</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">避免使用現成瓶裝含防結塊澱粉的起司粉，現刨起司接觸面積大、融化極快。</p>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface-container-lowest p-3 rounded-lg shadow-sm">
+<span class="w-5 h-5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm flex items-center justify-center shrink-0 mt-0.5 font-bold">3</span>
+<div class="space-y-0.5">
+<p class="text-label-md font-label-md text-on-surface">少量多次如落雪鋪灑</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">邊灑邊迅速旋轉翻拌，切忌整碗起司一次傾倒進鍋中央。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Spacer for sticky button -->
+<div class="h-2"></div>
+</div>
+<!-- Sticky Bottom Drawer Action CTA -->
+<div class="p-margin pt-space-xs bg-surface-container-lowest shadow-[0_-4px_16px_rgba(30,24,18,0.06)] shrink-0">
+<button class="w-full h-12 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-2 transition-transform active:scale-[0.99] shadow-md" onclick="history.back()">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">soup_kitchen</span>
+<span>我知道了，回鍋拯救起司醬汁</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  // Add subtle tactile swipe-down to dismiss drawer
+  (function() {
+    const drawer = document.querySelector('.fixed.bottom-0');
+    if (!drawer) return;
+    let startY = 0;
+    let currentY = 0;
+
+    drawer.addEventListener('touchstart', (e) => {
+      startY = e.touches[0].clientY;
+    }, { passive: true });
+
+    drawer.addEventListener('touchmove', (e) => {
+      currentY = e.touches[0].clientY;
+      const deltaY = currentY - startY;
+      if (deltaY > 0 && drawer.scrollTop === 0) {
+        drawer.style.transform = `translateY(${Math.min(deltaY * 0.7, 240)}px)`;
+      }
+    }, { passive: true });
+
+    drawer.addEventListener('touchend', () => {
+      const deltaY = currentY - startY;
+      drawer.style.transition = 'transform 0.25s ease-out';
+      if (deltaY > 120 && drawer.scrollTop === 0) {
+        history.back();
+      } else {
+        drawer.style.transform = 'translateY(0)';
+      }
+      setTimeout(() => {
+        drawer.style.transition = '';
+      }, 250);
+    }, { passive: true });
+  })();
+</script></main><script src="../pwa-register.js"></script></body></html>
+

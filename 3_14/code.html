@@ -1,0 +1,558 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="mobile_stack" name="shell-type"/>
+<title>步驟教學 (步驟 3)   倒入番茄與雞肉慢燉</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        width: 100vw;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+      .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      .pt-safe {
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      main > :first-child {
+        margin-top: 0 !important;
+      }
+      main > :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-container": "#ca4a1c",
+            "on-surface-variant": "#59413a",
+            "secondary-fixed-dim": "#9dd3aa",
+            "on-secondary-container": "#3b6d4b",
+            "surface-bright": "#fbf9f6",
+            "primary-fixed-dim": "#ffb59d",
+            "tertiary-fixed-dim": "#88ceff",
+            "on-primary-fixed": "#390b00",
+            "outline": "#8d7168",
+            "on-tertiary-fixed-variant": "#004c6e",
+            "surface-container-highest": "#e4e2df",
+            "error": "#ba1a1a",
+            "secondary-container": "#b6edc2",
+            "inverse-on-surface": "#f2f0ed",
+            "surface": "#fbf9f6",
+            "on-secondary-fixed": "#00210e",
+            "surface-dim": "#dbdad7",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed-variant": "#1e5031",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-container": "#fffbff",
+            "surface-container": "#efeeeb",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "outline-variant": "#e1bfb5",
+            "tertiary": "#00628d",
+            "tertiary-container": "#007cb1",
+            "on-surface": "#1b1c1a",
+            "inverse-surface": "#30312f",
+            "on-background": "#1b1c1a",
+            "primary-fixed": "#ffdbd0",
+            "on-primary-fixed-variant": "#842500",
+            "on-tertiary-fixed": "#001e2f",
+            "secondary": "#376847",
+            "surface-container-high": "#eae8e5",
+            "on-tertiary-container": "#fcfcff",
+            "inverse-primary": "#ffb59d",
+            "surface-variant": "#e4e2df",
+            "primary": "#a83301",
+            "surface-tint": "#ab3504",
+            "on-error": "#ffffff",
+            "error-container": "#ffdad6",
+            "surface-container-low": "#f5f3f0",
+            "background": "#fbf9f6",
+            "secondary-fixed": "#b9efc5",
+            "tertiary-fixed": "#c8e6ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-sm": ["DM Sans"],
+            "body-md": ["DM Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-lg": ["DM Sans"]
+          },
+          "fontSize": {
+            "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+            "label-lg": ["15px", {"lineHeight": "20px", "fontWeight": "600"}],
+            "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+            "label-md": ["13px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen">
+<header class="fixed top-0 w-full z-40 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(30,24,18,0.06)]">
+<div class="h-16 px-margin flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<button aria-label="返回" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors shrink-0" onclick="history.back()">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm text-on-surface truncate">步驟教學 (步驟 3)   倒入番茄與雞肉慢燉</h1>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="收藏食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[22px]">bookmark</span>
+</button>
+<button aria-label="分享食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[22px]">share</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1"><div class="flex flex-col w-full pb-8">
+<!-- Step Progress Header -->
+<div class="flex flex-col gap-space-xs mb-space-md">
+<div class="flex items-center justify-between text-on-surface-variant font-label-md text-label-md">
+<div class="flex items-center gap-1.5 font-headline-sm text-headline-sm text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">restaurant_menu</span>
+<span>步驟教學 3 / 4</span>
+</div>
+<span class="bg-secondary-container/60 text-on-secondary-container px-2.5 py-0.5 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+        進度 75%
+      </span>
+</div>
+<!-- Progress Bar Track -->
+<div class="w-full h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500 ease-out" style="width: 75%"></div>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span>預估慢燉 20 分鐘 · 一鍋到底濃縮鮮味</span>
+</div>
+</div>
+<!-- Hero Visual Card -->
+<div class="relative w-full rounded-xl overflow-hidden bg-surface-container-low shadow-[0_4px_16px_rgba(30,24,18,0.06)] mb-space-md">
+<div class="relative aspect-[16/10] w-full">
+<img alt="普羅旺斯燉雞蔬菜煲慢燉過程" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDag0_oEP5-pxE7UuWw60l5arGQDSEeZD00dNsuNjM2CIjFWXZsDDzNHmgo8qF-AeJki80eSW-Mw_9Mib_aCb5WSOls4kCuVu0iMZSRv4le-5EnbViopferpGsoxcXdVRsWHrvXgnHcYUYtWzk76EjvMGjF9MoKW0goNtjRGhki9Bsw9P_qaozILwa7F_UqfcOZDTzMzvdmtTMeWzL3gtPioqZ0LdT0lJPXsUPwAOJ"/>
+<!-- Soft Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-inverse-surface/20 to-transparent"></div>
+<!-- Live Floating Badges -->
+<div class="absolute top-3 left-3 flex flex-wrap items-center gap-2">
+<span class="bg-surface/95 backdrop-blur-md text-on-surface px-2.5 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[15px] text-primary" style="font-variation-settings: 'FILL' 1;">outdoor_grill</span>
+          STEP 03 · 蓋蓋慢燉 20分
+        </span>
+<span class="bg-primary/90 backdrop-blur-md text-on-primary px-2.5 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+          微沸小火
+        </span>
+</div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface px-2 py-0.5 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">eco</span>
+        香氣深層熟成中
+      </div>
+</div>
+<!-- Step Title & Description inside Hero Box -->
+<div class="p-space-md bg-surface-container-lowest">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">
+        倒入去皮番茄與高湯，金黃雞肉回鍋蓋蓋慢燉
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        將炒軟焦糖化的鮮蔬中倒入整罐切碎去皮番茄與少許白酒/高湯，充分拌勻刮起鍋底Fond精華。將金黃雞腿排皮朝上浸入湯汁，擺入迷迭香與月桂葉，蓋上鑄鐵鍋蓋轉微火慢燉20分鐘，讓雞肉軟嫩多汁、湯汁濃郁鮮美。
+      </p>
+</div>
+</div>
+<!-- Required Cookware Pills -->
+<div class="flex flex-col gap-2 mb-space-lg">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">skillet</span>
+        本步驟必備器具
+      </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">點擊可看操作細節</span>
+</div>
+<div class="flex flex-col gap-2">
+<button class="w-full text-left bg-surface-container-lowest hover:bg-surface-container-low transition-colors rounded-xl p-3 shadow-[0_2px_8px_rgba(30,24,18,0.04)] flex items-center justify-between" type="button">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">soup_kitchen</span>
+</span>
+<div class="truncate">
+<div class="font-label-md text-label-md text-on-surface">26cm 琺瑯鑄鐵淺鍋</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">厚重鍋蓋微壓鎖水，水氣內對流不流失</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-outline shrink-0">chevron_right</span>
+</button>
+<button class="w-full text-left bg-surface-container-lowest hover:bg-surface-container-low transition-colors rounded-xl p-3 shadow-[0_2px_8px_rgba(30,24,18,0.04)] flex items-center justify-between" type="button">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-8 h-8 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[18px]">flatware</span>
+</span>
+<div class="truncate">
+<div class="font-label-md text-label-md text-on-surface">耐高溫料理夾</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">夾回雞腿排皮朝上，保護香脆表皮不被刮破</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-outline shrink-0">chevron_right</span>
+</button>
+<button class="w-full text-left bg-surface-container-lowest hover:bg-surface-container-low transition-colors rounded-xl p-3 shadow-[0_2px_8px_rgba(30,24,18,0.04)] flex items-center justify-between" type="button">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant shrink-0">
+<span class="material-symbols-outlined text-[18px]">back_hand</span>
+</span>
+<div class="truncate">
+<div class="font-label-md text-label-md text-on-surface">加厚隔熱防燙手套</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">揭蓋檢查與防蒸氣燙傷，鑄鐵鍋把手極燙</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-outline shrink-0">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Interactive Kitchen Cooking Timer Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.06)] mb-space-lg relative overflow-hidden">
+<!-- Top Decorative Line -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary via-primary-container to-secondary"></div>
+<div class="flex items-center justify-between mb-space-sm pt-1">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">timer</span>
+</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">專屬慢燉計時器</span>
+</div>
+<span class="bg-surface-container text-on-surface-variant px-2.5 py-0.5 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-primary">notifications_active</span>
+        音效已就緒 🔔
+      </span>
+</div>
+<!-- Timer Display -->
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col items-center justify-center my-space-sm">
+<div class="text-[52px] leading-[56px] font-display-lg font-bold text-on-surface tracking-tight" id="timer-display">
+        20:00
+      </div>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm mt-1 text-center">
+<span class="material-symbols-outlined text-[15px] text-secondary">check_circle</span>
+<span>目標狀態：微沸冒小泡，肉質軟嫩，蔬菜化為濃郁醬汁</span>
+</div>
+<!-- Quick Adjust Micro-Buttons -->
+<div class="flex items-center gap-2 mt-4">
+<button class="px-3 py-1.5 bg-surface-container-lowest hover:bg-surface-container text-on-surface rounded-lg font-label-md text-label-md shadow-sm transition-transform active:scale-95 flex items-center gap-1" id="btn-minus-1" type="button">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+          1 分鐘
+        </button>
+<button class="px-2.5 py-1.5 bg-surface-container-lowest hover:bg-surface-container text-on-surface rounded-lg font-label-md text-label-md shadow-sm transition-transform active:scale-95" id="btn-minus-30s" type="button">
+          -30秒
+        </button>
+<button class="px-2.5 py-1.5 bg-surface-container-lowest hover:bg-surface-container text-on-surface rounded-lg font-label-md text-label-md shadow-sm transition-transform active:scale-95" id="btn-plus-30s" type="button">
+          +30秒
+        </button>
+<button class="px-3 py-1.5 bg-surface-container-lowest hover:bg-surface-container text-on-surface rounded-lg font-label-md text-label-md shadow-sm transition-transform active:scale-95 flex items-center gap-1" id="btn-plus-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+          1 分鐘
+        </button>
+</div>
+</div>
+<!-- Action Buttons for Timer -->
+<div class="flex items-center gap-2 mt-3">
+<button class="flex-1 h-12 bg-primary hover:bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-[0_4px_12px_rgba(168,51,1,0.25)] transition-all active:scale-[0.98]" id="btn-timer-toggle" type="button">
+<span class="material-symbols-outlined text-[20px]" id="timer-icon">play_arrow</span>
+<span id="timer-btn-text">開始慢燉計時 (20分)</span>
+</button>
+<button aria-label="重設計時器" class="w-12 h-12 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center transition-colors" id="btn-timer-reset" type="button">
+<span class="material-symbols-outlined text-[20px]">restart_alt</span>
+</button>
+</div>
+</div>
+<!-- Step Ingredients Check-list Section -->
+<div class="flex flex-col gap-3 mb-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-4 bg-primary rounded-full"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">本步驟下鍋食材核對</h3>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-2.5 py-0.5 rounded-full" id="checklist-counter">
+        已核對 0/4
+      </span>
+</div>
+<div class="flex flex-col gap-2.5">
+<!-- Item 1 -->
+<label class="group relative bg-surface-container-lowest rounded-xl p-3.5 shadow-[0_2px_10px_rgba(30,24,18,0.04)] flex items-start gap-3 cursor-pointer select-none transition-all hover:bg-surface-container-low/70">
+<input class="ingredient-checkbox mt-1 w-5 h-5 rounded text-secondary focus:ring-0 bg-surface-container-high border-0 transition-colors" type="checkbox"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-lg text-label-lg text-on-surface item-title">🥫 義大利去皮切碎番茄罐頭</span>
+<span class="font-label-md text-label-md text-primary shrink-0">1罐 (400g)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">酸甜濃郁天然果酸，軟化雞肉纖維</p>
+</div>
+</label>
+<!-- Item 2 -->
+<label class="group relative bg-surface-container-lowest rounded-xl p-3.5 shadow-[0_2px_10px_rgba(30,24,18,0.04)] flex items-start gap-3 cursor-pointer select-none transition-all hover:bg-surface-container-low/70">
+<input class="ingredient-checkbox mt-1 w-5 h-5 rounded text-secondary focus:ring-0 bg-surface-container-high border-0 transition-colors" type="checkbox"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-lg text-label-lg text-on-surface item-title">🍷 干白酒或低鈉高湯</span>
+<span class="font-label-md text-label-md text-primary shrink-0">80ml</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">去腥提鮮，蒸發後留下醇厚香氣</p>
+</div>
+</label>
+<!-- Item 3 -->
+<label class="group relative bg-surface-container-lowest rounded-xl p-3.5 shadow-[0_2px_10px_rgba(30,24,18,0.04)] flex items-start gap-3 cursor-pointer select-none transition-all hover:bg-surface-container-low/70">
+<input class="ingredient-checkbox mt-1 w-5 h-5 rounded text-secondary focus:ring-0 bg-surface-container-high border-0 transition-colors" type="checkbox"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-lg text-label-lg text-on-surface item-title">🍗 步驟 1 煎香金黃雞腿排</span>
+<span class="font-label-md text-label-md text-primary shrink-0">4塊</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">皮朝上擺放，保持雞皮酥脆不被完全浸爛</p>
+</div>
+</label>
+<!-- Item 4 -->
+<label class="group relative bg-surface-container-lowest rounded-xl p-3.5 shadow-[0_2px_10px_rgba(30,24,18,0.04)] flex items-start gap-3 cursor-pointer select-none transition-all hover:bg-surface-container-low/70">
+<input class="ingredient-checkbox mt-1 w-5 h-5 rounded text-secondary focus:ring-0 bg-surface-container-high border-0 transition-colors" type="checkbox"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-lg text-label-lg text-on-surface item-title">🌿 新鮮迷迭香與月桂葉</span>
+<span class="font-label-md text-label-md text-primary shrink-0">2枝 / 2片</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">深層釋放南法草本木質香氣</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Chef's Secret Tips & Emergency Guide -->
+<div class="bg-primary-fixed/20 rounded-xl p-space-md shadow-[0_2px_12px_rgba(30,24,18,0.04)] mb-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center gap-2 text-primary font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+<span>主廚關鍵金律 · 鑄鐵鎖水慢燉心法</span>
+</div>
+<!-- Tip 1 -->
+<div class="bg-surface-container-lowest/80 rounded-xl p-3 flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center shrink-0 mt-0.5">1</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface">雞皮務必朝上露出湯面</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">湯汁只需浸到肉身一半，露出的金黃雞皮能吸收鍋內對流熱氣，既軟嫩又不會軟爛無味。</p>
+</div>
+</div>
+<!-- Tip 2 -->
+<div class="bg-surface-container-lowest/80 rounded-xl p-3 flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center shrink-0 mt-0.5">2</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface">微火保持微沸 (Simmer)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">鑄鐵鍋蓄熱極佳，爐火轉至最小芯火即可維持微沸，大火會使雞肉緊縮發柴並容易黏底。</p>
+</div>
+</div>
+<!-- Emergency Card Link -->
+<button class="w-full text-left bg-surface-container-lowest rounded-xl p-3 hover:bg-surface-container-high transition-colors flex items-center justify-between shadow-sm mt-1" type="button">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-[20px]">emergency</span>
+<span class="font-label-md text-label-md text-on-surface">萬一湯汁太乾或撲鍋溢出？急救與火候調控撇步</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[18px]">open_in_new</span>
+</button>
+</div>
+<!-- Bottom Action Navigation -->
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex items-center gap-space-sm">
+<button class="flex-1 h-12 bg-surface-container-lowest hover:bg-surface-container text-on-surface rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-1.5 shadow-[0_2px_8px_rgba(30,24,18,0.04)] transition-colors active:scale-[0.98]" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+        上一步：爆香鮮蔬
+      </button>
+<button class="flex-1 h-12 bg-primary hover:bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-1.5 shadow-[0_4px_16px_rgba(168,51,1,0.25)] transition-all active:scale-[0.98]" type="button">
+        下一步：收汁擺盤
+        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Subtle Quick Helper Links -->
+<div class="flex items-center justify-center gap-6 text-on-surface-variant font-label-md text-label-md py-1">
+<button class="hover:text-primary transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+        食譜總覽
+      </button>
+<span class="text-surface-container-highest">·</span>
+<button class="hover:text-primary transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">bookmark_add</span>
+        暫存料理手帳
+      </button>
+</div>
+</div>
+</div>
+<script>
+  // Timer interactive logic
+  (function() {
+    let totalSeconds = 20 * 60;
+    let initialSeconds = 20 * 60;
+    let timerId = null;
+    let isRunning = false;
+
+    const display = document.getElementById('timer-display');
+    const toggleBtn = document.getElementById('btn-timer-toggle');
+    const resetBtn = document.getElementById('btn-timer-reset');
+    const timerIcon = document.getElementById('timer-icon');
+    const timerBtnText = document.getElementById('timer-btn-text');
+
+    function updateDisplay() {
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      display.textContent = 
+        String(minutes).padStart(2, '0') + ':' + String(seconds).padStart(2, '0');
+    }
+
+    function startTimer() {
+      if (isRunning) return;
+      isRunning = true;
+      timerIcon.textContent = 'pause';
+      timerBtnText.textContent = '暫停慢燉計時';
+      toggleBtn.classList.remove('bg-primary');
+      toggleBtn.classList.add('bg-secondary');
+
+      timerId = setInterval(() => {
+        if (totalSeconds > 0) {
+          totalSeconds--;
+          updateDisplay();
+        } else {
+          clearInterval(timerId);
+          isRunning = false;
+          timerIcon.textContent = 'alarm_on';
+          timerBtnText.textContent = '慢燉完成！揭蓋收汁';
+          toggleBtn.classList.remove('bg-secondary');
+          toggleBtn.classList.add('bg-primary-container');
+          alert('⏰ 叮！20分鐘慢燉完成，雞肉已軟嫩多汁，可以準備下一步！');
+        }
+      }, 1000);
+    }
+
+    function pauseTimer() {
+      if (!isRunning) return;
+      clearInterval(timerId);
+      isRunning = false;
+      timerIcon.textContent = 'play_arrow';
+      timerBtnText.textContent = '繼續慢燉計時';
+      toggleBtn.classList.add('bg-primary');
+      toggleBtn.classList.remove('bg-secondary');
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      if (isRunning) {
+        pauseTimer();
+      } else {
+        startTimer();
+      }
+    });
+
+    resetBtn.addEventListener('click', () => {
+      pauseTimer();
+      totalSeconds = initialSeconds;
+      timerIcon.textContent = 'play_arrow';
+      timerBtnText.textContent = '開始慢燉計時 (20分)';
+      updateDisplay();
+    });
+
+    document.getElementById('btn-minus-1').addEventListener('click', () => {
+      totalSeconds = Math.max(0, totalSeconds - 60);
+      updateDisplay();
+    });
+    document.getElementById('btn-plus-1').addEventListener('click', () => {
+      totalSeconds += 60;
+      updateDisplay();
+    });
+    document.getElementById('btn-minus-30s').addEventListener('click', () => {
+      totalSeconds = Math.max(0, totalSeconds - 30);
+      updateDisplay();
+    });
+    document.getElementById('btn-plus-30s').addEventListener('click', () => {
+      totalSeconds += 30;
+      updateDisplay();
+    });
+
+    // Checklist Counter Logic
+    const checkboxes = document.querySelectorAll('.ingredient-checkbox');
+    const counterDisplay = document.getElementById('checklist-counter');
+
+    function updateChecklist() {
+      let checkedCount = 0;
+      checkboxes.forEach(cb => {
+        const title = cb.closest('label').querySelector('.item-title');
+        if (cb.checked) {
+          checkedCount++;
+          title.classList.add('line-through', 'text-on-surface-variant');
+        } else {
+          title.classList.remove('line-through', 'text-on-surface-variant');
+        }
+      });
+      counterDisplay.textContent = '已核對 ' + checkedCount + '/4';
+      if (checkedCount === 4) {
+        counterDisplay.classList.add('bg-secondary-container', 'text-on-secondary-container');
+        counterDisplay.classList.remove('bg-surface-container', 'text-on-surface-variant');
+      } else {
+        counterDisplay.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+        counterDisplay.classList.add('bg-surface-container', 'text-on-surface-variant');
+      }
+    }
+
+    checkboxes.forEach(cb => cb.addEventListener('change', updateChecklist));
+  })();
+</script></main>
+<script src="../pwa-register.js"></script></body></html>
+

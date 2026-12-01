@@ -1,0 +1,264 @@
+﻿<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'on-secondary-container': '#3b6d4b', 'on-tertiary-fixed': '#001e2f', 'primary-fixed-dim': '#ffb59d', 'tertiary-fixed-dim': '#88ceff', 'on-primary-container': '#fffbff', 'surface-dim': '#dbdad7', 'surface-container-lowest': '#ffffff', 'on-secondary-fixed-variant': '#1e5031', 'surface-variant': '#e4e2df', 'on-error': '#ffffff', 'error': '#ba1a1a', 'secondary': '#376847', 'surface-container': '#efeeeb', 'on-surface-variant': '#59413a', 'secondary-fixed': '#b9efc5', 'secondary-container': '#b6edc2', 'surface': '#fbf9f6', 'background': '#fbf9f6', 'inverse-on-surface': '#f2f0ed', 'on-primary-fixed': '#390b00', 'secondary-fixed-dim': '#9dd3aa', 'on-secondary': '#ffffff', 'on-background': '#1b1c1a', 'on-error-container': '#93000a', 'on-primary-fixed-variant': '#842500', 'primary-fixed': '#ffdbd0', 'tertiary-fixed': '#c8e6ff', 'on-tertiary-container': '#fcfcff', 'primary': '#a83301', 'on-secondary-fixed': '#00210e', 'outline': '#8d7168', 'on-surface': '#1b1c1a', 'surface-container-low': '#f5f3f0', 'on-primary': '#ffffff', 'surface-container-highest': '#e4e2df', 'inverse-primary': '#ffb59d', 'on-tertiary': '#ffffff', 'tertiary-container': '#007cb1', 'surface-bright': '#fbf9f6', 'outline-variant': '#e1bfb5', 'on-tertiary-fixed-variant': '#004c6e', 'error-container': '#ffdad6', 'primary-container': '#ca4a1c', 'inverse-surface': '#30312f', 'tertiary': '#00628d', 'surface-tint': '#ab3504', 'surface-container-high': '#eae8e5' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-xs': '0.25rem', 'space-lg': '1.5rem', 'space-xl': '2rem', 'margin': '1.25rem', 'space-sm': '0.5rem', 'space-md': '1rem', 'gutter': '1rem' }, fontFamily: { 'body-md': ['DM Sans'], 'label-lg': ['Plus Jakarta Sans'], 'label-md': ['Plus Jakarta Sans'], 'body-lg': ['DM Sans'], 'display-lg': ['Plus Jakarta Sans'], 'headline-lg': ['Plus Jakarta Sans'], 'body-sm': ['DM Sans'], 'label-sm': ['Plus Jakarta Sans'], 'headline-md': ['Plus Jakarta Sans'], 'headline-sm': ['Plus Jakarta Sans'] }, fontSize: { 'body-md': ['16px', { lineHeight: '24px', fontWeight: '400' }], 'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }], 'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.01em', fontWeight: '600' }], 'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }], 'display-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.02em', fontWeight: '700' }], 'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.015em', fontWeight: '700' }], 'body-sm': ['14px', { lineHeight: '20px', fontWeight: '400' }], 'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.02em', fontWeight: '600' }], 'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '600' }], 'headline-sm': ['18px', { lineHeight: '24px', fontWeight: '600' }] } } } };</script><style>@layer base { .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } }</style></head><body class="bg-surface text-on-surface antialiased min-h-full flex flex-col"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col items-center pt-2 pb-1"><div class="w-10 h-1.5 rounded-full bg-outline-variant/60"></div></div><div class="h-14 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Close or go back" class="min-w-[44px] min-h-[44px] -ml-2 rounded-full flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-2xl">expand_more</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface truncate font-semibold">Recipe Detail Modal</h1></div><div class="flex items-center gap-space-sm"><button aria-label="Bookmark entry" class="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-2xl">bookmark</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full bg-surface pt-14 pb-safe"><div class="flex flex-col w-full relative">
+<!-- Interactive Floating Toast Notification (Save Confirmation) -->
+<div class="sticky top-2 z-40 mx-margin mb-space-md transition-all duration-300 ease-out" id="toastNotification">
+<div class="bg-inverse-surface/95 backdrop-blur-md text-inverse-on-surface rounded-2xl shadow-xl px-4 py-3 flex items-start justify-between gap-space-sm shadow-[0_8px_24px_rgba(30,24,18,0.18)]">
+<div class="flex items-start gap-3 min-w-0">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-on-secondary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-inverse-on-surface font-semibold tracking-tight">評分與心得已更新為 5.0 顆星</span>
+<span class="bg-primary/20 text-primary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full font-medium">剛才更新</span>
+</div>
+<p class="font-body-sm text-body-sm text-surface-variant/80 mt-0.5 truncate">星級與主廚心得已同步至料理手帳與相簿</p>
+</div>
+</div>
+<div class="flex items-center gap-1 shrink-0 ml-2">
+<button class="min-h-[36px] px-2.5 rounded-full bg-primary-container/30 hover:bg-primary-container/40 text-primary-fixed text-label-md font-label-md flex items-center gap-1 transition-colors active:scale-95" onclick="undoUpdate()">
+<span class="material-symbols-outlined text-[16px]">undo</span>
+<span>復原</span>
+</button>
+<button aria-label="關閉通知" class="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-full text-surface-variant hover:text-inverse-on-surface transition-colors" onclick="dismissToast()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Scrollable Recipe Detail Modal Body -->
+<div class="px-margin flex flex-col gap-space-lg pb-10">
+<!-- Meta Context Bar -->
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 bg-secondary-container/60 text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>1週前完成烹飪 (2024/03/21 晚餐)</span>
+</div>
+<div class="flex items-center gap-1">
+<button aria-label="分享料理手帳" class="min-w-[40px] min-h-[40px] rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+</button>
+<button aria-label="關閉詳情" class="min-w-[40px] min-h-[40px] rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface active:scale-95 transition-all" onclick="history.back()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- Visual Hero Food Card -->
+<div class="relative rounded-2xl overflow-hidden shadow-[0_8px_24px_rgba(30,24,18,0.08)] bg-surface-container-low">
+<img alt="法式香草烤羊肩排" class="w-full h-64 object-cover object-center" src="https://lh3.googleusercontent.com/aida/ALJJyrA0gb05FgPbCF-hPFAsP0UsZVPLcLpO7yqKuVxA-JvhA0isOFc6iQY36J50Hk0VYUdTtq3qrM1xuqjIMguiDYhAyi_UZjFpMLttjy6uPOE4lhKBvyjSyLCs5ssr1UoW6ZcnNEnMAjgR26XePGoI9svqvnYd09GvF_tedQiXDVpl0QVX5hDMdEPuc0OQQ0va76kWBUAztN7f4wcAc12O7QLCv_c9sYsRGmsGrPF8q_If4w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-inverse-surface/20 to-transparent"></div>
+<!-- Floating Visual Badges -->
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="bg-surface/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm px-3 py-1 rounded-full shadow-sm">法式經典烤肉</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-end justify-between">
+<div class="bg-primary/95 text-on-primary font-label-md text-label-md px-3.5 py-1.5 rounded-full flex items-center gap-1.5 shadow-md backdrop-blur-sm">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold">5.0 完美滿分</span>
+</div>
+<div class="bg-inverse-surface/70 text-inverse-on-surface backdrop-blur-md px-2.5 py-1 rounded-lg font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+<span>手帳寫真 4 張</span>
+</div>
+</div>
+</div>
+<!-- Recipe Title & Subtitle -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">法式香草烤羊肩排</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">普羅旺斯綜合香草 · 第戎芥末籽酥頂 · 鮮嫩多汁</p>
+</div>
+<!-- Quick Stats Bento Row -->
+<div class="grid grid-cols-3 gap-2.5">
+<div class="bg-surface-container-lowest p-3 rounded-xl flex flex-col items-center justify-center text-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-[22px] mb-1">timer</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">實際耗時</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold mt-0.5">35 分鐘</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl flex flex-col items-center justify-center text-center shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[22px] mb-1">skillet</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">選用鍋具</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold mt-0.5">鑄鐵盤+烤箱</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl flex flex-col items-center justify-center text-center shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-[22px] mb-1">local_fire_department</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">料理難度</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold mt-0.5">高階精緻</span>
+</div>
+</div>
+<!-- Chef's Notes Section (Updated to 5.0) -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.06)] flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-2 border-none">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">主廚烹調筆記</h3>
+</div>
+<button class="bg-surface-container px-3 py-1.5 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface flex items-center gap-1 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[14px]">edit</span>
+<span>編輯筆記</span>
+</button>
+</div>
+<!-- Rating Highlight Banner -->
+<div class="bg-surface-container-low rounded-xl p-3.5 flex items-center justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold mt-1">完美滿分神作 5.0</span>
+</div>
+<div class="bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm px-2.5 py-1 rounded-full flex items-center gap-1 font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>剛更新</span>
+</div>
+</div>
+<!-- Chef Review Quote -->
+<div class="relative pl-3.5 bg-surface-container-low/50 py-3 pr-3 rounded-r-xl">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary rounded-l-full"></div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          羊肩排先以迷迭香、百里香與大蒜醃漬入味，下鍋大火將表皮煎出誘人金黃焦香鎖住肉汁；接著刷上第戎芥末醬，裹滿香草麵包粉與現磨帕瑪森乾酪入烤箱烘烤至完美的 Medium-Rare（粉嫩中心）。出爐靜置切開，酥脆外皮與多汁肉質達到極致平衡，香氣溢滿整個餐廳！
+        </p>
+</div>
+<!-- Next Steps Tip Card -->
+<div class="bg-primary-fixed/20 p-3.5 rounded-xl flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">tips_and_updates</span>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-primary-fixed-variant font-bold">下次筆記 (Next Steps)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-normal">
+            烘烤出爐後的靜置時間可稍延長至 8 分鐘，讓肉汁回流更飽滿，第戎芥末可稍微增加黑胡椒粗粒以增添辛香層次。
+          </p>
+</div>
+</div>
+</div>
+<!-- Flavor & Note Tags -->
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant font-semibold">風味與心得特徵</span>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface">#普羅旺斯香草</span>
+<span class="bg-surface-container px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface">#酥脆香草頂</span>
+<span class="bg-surface-container px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface">#粉嫩多汁</span>
+<span class="bg-surface-container px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface">#絕配波爾多紅酒</span>
+<span class="bg-surface-container px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface">#宴客硬菜</span>
+</div>
+</div>
+<!-- Core Ingredients List -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.06)] flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">核心食材與比例</h4>
+<span class="font-label-sm text-label-sm bg-secondary-container/70 text-on-secondary-container px-2.5 py-0.5 rounded-full font-medium">2人份 · 已備齊</span>
+</div>
+<div class="flex flex-col gap-2 mt-1">
+<div class="flex items-center justify-between py-2 px-1">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-body-md text-body-md text-on-surface">紐西蘭法式小羊排</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">500g</span>
+</div>
+<div class="flex items-center justify-between py-2 px-1 bg-surface-container-low/40 rounded-lg">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-body-md text-body-md text-on-surface">新鮮香草碎 (迷迭香/百里香)</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">25g</span>
+</div>
+<div class="flex items-center justify-between py-2 px-1">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-body-md text-body-md text-on-surface">第戎芥末籽醬</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">2 大匙</span>
+</div>
+<div class="flex items-center justify-between py-2 px-1 bg-surface-container-low/40 rounded-lg">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-body-md text-body-md text-on-surface">法式香草麵包粉</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">40g</span>
+</div>
+<div class="flex items-center justify-between py-2 px-1">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-body-md text-body-md text-on-surface">熟成帕瑪森乾酪末</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">15g</span>
+</div>
+</div>
+</div>
+<!-- Achievement Unlock Card -->
+<div class="bg-gradient-to-br from-primary-fixed/40 via-surface-container to-secondary-fixed/30 rounded-2xl p-4 flex items-center gap-3.5 shadow-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[28px] text-primary" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">🏆 米其林級烤肉大師</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">達成滿分 5.0 評價與完整烹飪心得手記</p>
+</div>
+</div>
+<!-- Bottom Actions Container -->
+<div class="flex flex-col gap-3 pt-2">
+<div class="grid grid-cols-2 gap-3">
+<button class="min-h-[48px] px-4 rounded-xl bg-surface-container-lowest text-on-surface font-label-lg text-label-lg font-semibold shadow-sm flex items-center justify-center gap-1.5 active:scale-98 transition-all hover:bg-surface-container">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+<span>修改心得</span>
+</button>
+<button class="min-h-[48px] px-4 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-semibold shadow-md flex items-center justify-center gap-1.5 active:scale-98 transition-all hover:bg-primary/90">
+<span class="material-symbols-outlined text-[18px]">restaurant</span>
+<span>再烤一次這道菜</span>
+</button>
+</div>
+<button class="py-2.5 flex items-center justify-center gap-1 text-on-surface-variant/70 hover:text-error transition-colors font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">delete_outline</span>
+<span>刪除此篇料理紀錄</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  function dismissToast() {
+    const toast = document.getElementById('toastNotification');
+    if (toast) {
+      toast.style.opacity = '0';
+      toast.style.transform = 'translateY(-12px)';
+      setTimeout(() => {
+        toast.remove();
+      }, 300);
+    }
+  }
+
+  function undoUpdate() {
+    const toast = document.getElementById('toastNotification');
+    if (toast) {
+      toast.innerHTML = `
+        <div class="bg-inverse-surface/95 backdrop-blur-md text-inverse-on-surface rounded-2xl shadow-xl px-4 py-3 flex items-center justify-between w-full">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-[20px]">history</span>
+            <span class="font-label-md text-label-md">已恢復至變更前的評價紀錄</span>
+          </div>
+          <button onclick="dismissToast()" class="text-surface-variant hover:text-inverse-on-surface min-w-[32px] min-h-[32px] flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+      `;
+      setTimeout(dismissToast, 2600);
+    }
+  }
+
+  // Auto-dismiss after 6 seconds if left untouched
+  setTimeout(() => {
+    const toast = document.getElementById('toastNotification');
+    if (toast && toast.style.opacity !== '0') {
+      dismissToast();
+    }
+  }, 6000);
+</script></main><script src="../pwa-register.js"></script></body></html>
+

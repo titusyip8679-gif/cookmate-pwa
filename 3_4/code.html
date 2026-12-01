@@ -1,0 +1,272 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-Hant"><head><meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary": "#ffffff", "on-tertiary-container": "#fcfcff", "tertiary-container": "#007cb1", "secondary-fixed-dim": "#9dd3aa", "primary-fixed-dim": "#ffb59d", "on-error-container": "#93000a", "inverse-primary": "#ffb59d", "inverse-on-surface": "#f2f0ed", "on-surface-variant": "#59413a", "primary": "#a83301", "on-secondary-container": "#3b6d4b", "surface-dim": "#dbdad7", "on-secondary": "#ffffff", "primary-container": "#ca4a1c", "outline": "#8d7168", "surface-container-high": "#eae8e5", "on-secondary-fixed-variant": "#1e5031", "on-background": "#1b1c1a", "secondary-container": "#b6edc2", "outline-variant": "#e1bfb5", "surface-container-lowest": "#ffffff", "background": "#fbf9f6", "error-container": "#ffdad6", "on-tertiary-fixed-variant": "#004c6e", "surface": "#fbf9f6", "tertiary-fixed": "#c8e6ff", "surface-bright": "#fbf9f6", "inverse-surface": "#30312f", "tertiary-fixed-dim": "#88ceff", "secondary": "#376847", "on-tertiary-fixed": "#001e2f", "on-primary-fixed-variant": "#842500", "surface-container-low": "#f5f3f0", "surface-container-highest": "#e4e2df", "tertiary": "#00628d", "on-primary": "#ffffff", "on-error": "#ffffff", "primary-fixed": "#ffdbd0", "error": "#ba1a1a", "on-primary-fixed": "#390b00", "on-primary-container": "#fffbff", "surface-tint": "#ab3504", "on-surface": "#1b1c1a", "secondary-fixed": "#b9efc5", "surface-container": "#efeeeb", "on-secondary-fixed": "#00210e", "surface-variant": "#e4e2df" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "margin": "1.25rem", "gutter": "1rem", "space-sm": "0.5rem", "space-xl": "2rem" }, "fontFamily": { "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["DM Sans"], "body-lg": ["DM Sans"], "label-lg": ["Plus Jakarta Sans"], "body-sm": ["DM Sans"], "headline-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, "fontSize": { "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(30,24,18,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="返回" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface tracking-tight">步驟教學 (步驟 3)</h1></div><div class="flex items-center gap-space-xs"><button aria-label="收藏食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[22px]">bookmark</span></button><button aria-label="分享食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[22px]">share</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 bg-surface"><div class="flex flex-col w-full relative">
+<!-- Dimmed Underlay: Step 3 Cooking View Preview -->
+<div aria-hidden="true" class="relative w-full overflow-hidden filter blur-[2px] opacity-40 pointer-events-none select-none">
+<div class="p-margin flex flex-col gap-space-md">
+<!-- Simulated Step 3 Context Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold">步驟 03 / 06</span>
+<div class="flex items-center gap-1 bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded-full text-label-sm">
+<span class="material-symbols-outlined text-[14px]">timer</span>
+<span>倒數 20:00</span>
+</div>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">蓋鍋微沸慢燉 · 釋放時蔬鮮甜</h2>
+<div class="w-full h-44 rounded-lg bg-cover bg-center mb-3" data-alt="Golden brown chicken thighs simmering in a shallow enameled red cast iron braiser pan with bubbling rich tomato sauce, zucchini, shallots, and fresh rosemary sprigs on a warm rustic wooden countertop with soft window light." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAI8jeg69dEKPOC5TroDN5UGnUYFRtZdQhz0iPNfK5jvaJB0RlyqS5N4iZ0xcr1FLGh6SqvgLkfJBvELXl6XoHZLi-duZNtBOT5xY7fc98M5TAeObklAo5TgCnqk7qneDoj2nkHwED7Ev5nfJ7_Wr66sLr164YKB-iKmD0Qt2dOBZUvY_TN0bHRDTjzMSFIDrzPM9KpPFCsbaET3V5wxfxHipzSvGnfrUd3zCOfaLWm')"></div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">將煎香之雞腿肉放回蔬菜番茄底醬中，轉極微小火，讓厚底鑄鐵鍋恆溫慢燉...</p>
+</div>
+</div>
+</div>
+<!-- Semi-Transparent Backdrop Overlay -->
+<div class="fixed inset-0 z-40 bg-on-surface/40 backdrop-blur-sm transition-opacity duration-300" id="drawerBackdrop"></div>
+<!-- Bottom Sheet Drawer Container -->
+<div class="fixed inset-x-0 bottom-0 z-50 flex flex-col max-h-[777px] bg-surface-container-lowest rounded-t-[28px] shadow-[0_-8px_32px_rgba(30,24,18,0.18)] transition-transform duration-300 ease-out transform translate-y-0" id="rescueDrawer">
+<!-- Drag Handle & Sticky Drawer Header -->
+<div class="pt-3 pb-2 px-margin flex flex-col items-center border-b border-surface-container">
+<div class="w-12 h-1.5 bg-surface-container-highest rounded-full mb-3 cursor-grab"></div>
+<div class="w-full flex items-start justify-between">
+<div class="flex flex-col gap-1 pr-2">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="inline-flex items-center gap-1 bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-2.5 py-0.5 rounded-full font-semibold">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+              主廚實戰慢燉指南
+            </span>
+<span class="inline-flex items-center gap-1 bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-2.5 py-0.5 rounded-full font-semibold">
+<span class="material-symbols-outlined text-[14px]">health_and_safety</span>
+              急救避坑
+            </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight mt-1">
+            慢燉急救與火候調控秘笈
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            普羅旺斯燉雞蔬菜煲 · 鑄鐵鍋水氣平衡與微沸心法
+          </p>
+</div>
+<button aria-label="關閉急救抽屜" class="w-9 h-9 shrink-0 flex items-center justify-center rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" id="closeDrawerBtn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Drawer Body Content -->
+<div class="flex-1 overflow-y-auto px-margin py-space-md flex flex-col gap-space-lg">
+<!-- Section 1: 10秒急救速查口訣 -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">bolt</span>
+            10秒急救速查口訣
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">瞄準鍋況 · 快速排解</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<!-- Item 1: 察 -->
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col items-center text-center">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container font-headline-sm text-headline-sm flex items-center justify-center mb-1">
+              察
+            </div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">看氣泡</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 leading-tight">微冒細泡最理想</span>
+</div>
+<!-- Item 2: 調 -->
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col items-center text-center">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container font-headline-sm text-headline-sm flex items-center justify-center mb-1">
+              調
+            </div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">轉最小</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 leading-tight">芯火恆溫防糊底</span>
+</div>
+<!-- Item 3: 補 -->
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col items-center text-center">
+<div class="w-7 h-7 rounded-full bg-secondary text-on-secondary font-headline-sm text-headline-sm flex items-center justify-center mb-1">
+              補
+            </div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">注熱湯</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 leading-tight">太乾加半碗熱湯</span>
+</div>
+<!-- Item 4: 洩 -->
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col items-center text-center">
+<div class="w-7 h-7 rounded-full bg-secondary text-on-secondary font-headline-sm text-headline-sm flex items-center justify-center mb-1">
+              洩
+            </div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">留微縫</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 leading-tight">撲鍋斜蓋散氣壓</span>
+</div>
+</div>
+</div>
+<!-- Section 2: 為什麼慢燉火候這麼關鍵？ (物理機制解惑) -->
+<div class="bg-surface-container-low rounded-2xl p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[18px]">science</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">為什麼火候寧小勿大？</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">膠原蛋白轉化明膠的溫控科學</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+          劇烈沸騰（100°C+）會使雞肉纖維瞬間緊繃收縮，逼出內部水分導致肉質乾柴發硬；而維持在 <strong class="text-primary font-semibold">85°C ~ 90°C 微沸狀態（Simmering）</strong>，能讓結締組織緩慢水解為豐盈軟嫩的明膠（Gelatin），肉汁飽滿豐腴，同時徹底阻絕番茄糊的天然糖分在高溫下焦底。
+        </p>
+<!-- Temperature comparison visual bar -->
+<div class="mt-2 bg-surface-container-lowest rounded-xl p-3 flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-secondary font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> 最佳微沸 (85°C~90°C)
+            </span>
+<span class="text-error font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-error"></span> 滾沸過熱 (100°C+)
+            </span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden flex">
+<div class="h-full bg-secondary" style="width: 72%;"></div>
+<div class="h-full bg-error" style="width: 28%;"></div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>慢化結締組織 · 軟嫩多汁</span>
+<span>肉質乾縮 · 焦糖碳化</span>
+</div>
+</div>
+</div>
+<!-- Section 3: 4 大主廚實戰急救秘笈 (常見慢燉突發狀況) -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">medical_services</span>
+          4 大主廚實戰急救秘笈
+        </h3>
+<!-- Rescue Card 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_8px_rgba(30,24,18,0.04)] flex flex-col gap-2">
+<div class="flex items-start gap-2.5">
+<span class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed text-label-sm font-headline-sm flex items-center justify-center shrink-0 mt-0.5 font-bold">1</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">症狀一：湯汁收太快，有焦味疑慮？</h4>
+<span class="bg-error-container text-on-error-container font-label-sm text-label-sm px-2 py-0.5 rounded-full font-medium">高風險</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-relaxed">
+<strong class="text-on-surface font-semibold">即刻處置：</strong>果斷關小火或離火，<span class="text-error font-semibold">切忌拿鏟用力刮鍋底</span>（避免將底部微焦的苦味翻起污染全鍋）。立刻沿鍋邊緩緩注入 100ml <strong class="text-on-surface">溫熱高湯或熱開水</strong>（切勿倒入冰水，防琺瑯熱震龜裂），用木匙平平將頂部食材稍微推移勻勻即可。
+              </p>
+</div>
+</div>
+</div>
+<!-- Rescue Card 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_8px_rgba(30,24,18,0.04)] flex flex-col gap-2">
+<div class="flex items-start gap-2.5">
+<span class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed text-label-sm font-headline-sm flex items-center justify-center shrink-0 mt-0.5 font-bold">2</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">症狀二：劇烈撲鍋、番茄紅湯沿縫溢出？</h4>
+<span class="bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full font-medium">常見</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-relaxed">
+<strong class="text-on-surface font-semibold">即刻處置：</strong>爐火過大或櫛瓜洋蔥釋水超出預期。請配戴隔熱手套將重蓋<strong class="text-primary font-semibold">「微斜推開 1cm 縫隙」</strong>，並立刻切換至爐心最小微火洩壓 2 分鐘，待氣泡平息為微冒細泡後，再重新將蓋密合。
+              </p>
+</div>
+</div>
+</div>
+<!-- Rescue Card 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_8px_rgba(30,24,18,0.04)] flex flex-col gap-2">
+<div class="flex items-start gap-2.5">
+<span class="w-6 h-6 rounded-full bg-secondary-fixed text-on-secondary-fixed font-headline-sm text-label-sm flex items-center justify-center shrink-0 mt-0.5 font-bold">3</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">症狀三：慢燉 10 分鐘，鍋內依然平靜不滾？</h4>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full font-medium">耐心</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-relaxed">
+<strong class="text-on-surface font-semibold">即刻處置：</strong>琺瑯鑄鐵鍋蓄熱量龐大、升溫較漸進。此時可暫時調至<strong class="text-on-surface font-semibold">「中小火 90 秒」</strong>催化循環，一旦聽到鍋內響起均勻咕嚕聲，即刻調回最小微火，善用鑄鐵的強效自循環水滴對流。
+              </p>
+</div>
+</div>
+</div>
+<!-- Rescue Card 4 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_8px_rgba(30,24,18,0.04)] flex flex-col gap-2">
+<div class="flex items-start gap-2.5">
+<span class="w-6 h-6 rounded-full bg-secondary-fixed text-on-secondary-fixed font-headline-sm text-label-sm flex items-center justify-center shrink-0 mt-0.5 font-bold">4</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">秘笈四：想要雞皮留香脆？湯位絕不沒頂</h4>
+<span class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full font-medium">主廚絕招</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-relaxed">
+<strong class="text-on-surface font-semibold">即刻處置：</strong>若出水量超標淹過雞肉，用深湯勺迅速舀出半碗湯汁暫存碗中（起鍋前收汁再回添）。始終保持<strong class="text-primary font-semibold">金黃雞皮露出湯面 1/3</strong>，讓循環熱蒸氣進行微烘烤，兼顧嫩肉與脆皮。
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 4: 鑄鐵鍋慢燉 3 大金律叮嚀 -->
+<div class="bg-surface-container-low rounded-2xl p-space-md flex flex-col gap-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+          鑄鐵鍋慢燉 3 大金律
+        </h3>
+<div class="flex flex-col gap-2.5">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface"><strong class="font-semibold text-on-surface">添液必用熱液：</strong>中途補水或高湯務必加熱，嚴禁潑灑冷水致琺瑯受溫差衝擊。</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface"><strong class="font-semibold text-on-surface">定時溫柔平晃：</strong>慢燉期間每 8~10 分鐘戴手套水平輕晃鍋身一次，避免濃稠番茄糖分沉澱。</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface"><strong class="font-semibold text-on-surface">餘溫燜煨心法：</strong>離火前 3 分鐘可直接熄火，藉由厚底保溫力繼續燜蒸，肉汁最深層吸附。</span>
+</div>
+</div>
+</div>
+<!-- Section 5: Step Photo Reference -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm flex flex-col">
+<div class="w-full h-36 bg-cover bg-center" data-alt="Close up overhead view of bubbling tomato and white wine broth with tender simmered chicken in an enameled red pot, warm steam gently rising, garnished with fresh rosemary and thyme leaves in soft natural morning lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBq_SyCUnS0yD8lBoihqQfB7wUqkibjGrOig7w8bE83eF6t3LAtbCig459cjwP0SPThjcjWv-8oAVnTWX_2fIDZC76x-e9erAspen9fdJkxARxffX_DcCTjxhLmUTyXdfKVjUchbt3L1diyvD0tW4BAst9djc3Fnhf0ge9_ZjjRNA3RX1Cgwo3Mm8nqr1RX8ckOJJ4QumXWzvLYpS5erYcD4OdsH8YM0g2Ltymi-jle')"></div>
+<div class="p-3 bg-surface-container-low flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-medium">最佳微沸外觀：邊緣細緻小氣泡輕冒</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Perfect Simmer</span>
+</div>
+</div>
+</div>
+<!-- Sticky Bottom Drawer CTA Footer -->
+<div class="p-margin bg-surface-container-lowest border-t border-surface-container pb-safe flex flex-col gap-2">
+<button class="w-full h-12 bg-primary hover:bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-all" id="dismissDrawerBtn">
+<span class="material-symbols-outlined text-[20px]">check</span>
+<span>我已掌握火候訣竅 · 返回慢燉步驟</span>
+</button>
+<p class="font-label-sm text-label-sm text-center text-on-surface-variant flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">tips_and_updates</span>
+        主廚叮嚀：鑄鐵鍋蓄熱極佳，火候寧小勿大，微沸慢燉是鮮嫩的唯一秘訣！
+      </p>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const rescueDrawer = document.getElementById('rescueDrawer');
+    const drawerBackdrop = document.getElementById('drawerBackdrop');
+    const closeDrawerBtn = document.getElementById('closeDrawerBtn');
+    const dismissDrawerBtn = document.getElementById('dismissDrawerBtn');
+
+    function closeDrawer() {
+      if (!rescueDrawer || !drawerBackdrop) return;
+      rescueDrawer.style.transform = 'translateY(100%)';
+      drawerBackdrop.style.opacity = '0';
+      drawerBackdrop.style.pointerEvents = 'none';
+      setTimeout(() => {
+        rescueDrawer.style.display = 'none';
+        drawerBackdrop.style.display = 'none';
+      }, 300);
+    }
+
+    if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', closeDrawer);
+    if (dismissDrawerBtn) dismissDrawerBtn.addEventListener('click', closeDrawer);
+    if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeDrawer);
+  })();
+</script></main><script src="../pwa-register.js"></script></body></html>
+

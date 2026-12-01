@@ -1,0 +1,511 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="mobile_stack" name="shell-type"/>
+<title>步驟教學 (步驟 4)   蒜香奶油義大利麵</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        width: 100vw;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+      .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      .pt-safe {
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      main > :first-child {
+        margin-top: 0 !important;
+      }
+      main > :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-container": "#ca4a1c",
+            "on-surface-variant": "#59413a",
+            "secondary-fixed-dim": "#9dd3aa",
+            "on-secondary-container": "#3b6d4b",
+            "surface-bright": "#fbf9f6",
+            "primary-fixed-dim": "#ffb59d",
+            "tertiary-fixed-dim": "#88ceff",
+            "on-primary-fixed": "#390b00",
+            "outline": "#8d7168",
+            "on-tertiary-fixed-variant": "#004c6e",
+            "surface-container-highest": "#e4e2df",
+            "error": "#ba1a1a",
+            "secondary-container": "#b6edc2",
+            "inverse-on-surface": "#f2f0ed",
+            "surface": "#fbf9f6",
+            "on-secondary-fixed": "#00210e",
+            "surface-dim": "#dbdad7",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed-variant": "#1e5031",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-container": "#fffbff",
+            "surface-container": "#efeeeb",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "outline-variant": "#e1bfb5",
+            "tertiary": "#00628d",
+            "tertiary-container": "#007cb1",
+            "on-surface": "#1b1c1a",
+            "inverse-surface": "#30312f",
+            "on-background": "#1b1c1a",
+            "primary-fixed": "#ffdbd0",
+            "on-primary-fixed-variant": "#842500",
+            "on-tertiary-fixed": "#001e2f",
+            "secondary": "#376847",
+            "surface-container-high": "#eae8e5",
+            "on-tertiary-container": "#fcfcff",
+            "inverse-primary": "#ffb59d",
+            "surface-variant": "#e4e2df",
+            "primary": "#a83301",
+            "surface-tint": "#ab3504",
+            "on-error": "#ffffff",
+            "error-container": "#ffdad6",
+            "surface-container-low": "#f5f3f0",
+            "background": "#fbf9f6",
+            "secondary-fixed": "#b9efc5",
+            "tertiary-fixed": "#c8e6ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-sm": ["DM Sans"],
+            "body-md": ["DM Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-lg": ["DM Sans"]
+          },
+          "fontSize": {
+            "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+            "label-lg": ["15px", {"lineHeight": "20px", "fontWeight": "600"}],
+            "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+            "label-md": ["13px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen">
+<header class="fixed top-0 w-full z-40 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(30,24,18,0.06)]">
+<div class="h-16 px-margin flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<button aria-label="返回步驟 3" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors shrink-0" onclick="history.back()">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm text-on-surface truncate">步驟教學 (步驟 4) - 蒜香奶油義大利麵</h1>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="收藏食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[22px]">bookmark</span>
+</button>
+<button aria-label="分享食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[22px]">share</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1"><div class="flex flex-col w-full pb-10">
+<!-- Progress Bar & Top Milestone Header -->
+<div class="flex flex-col gap-space-xs mb-space-md">
+<div class="flex items-center justify-between text-label-md font-label-md">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm font-semibold tracking-wide">
+          最終步驟
+        </span>
+<span class="text-on-surface font-semibold">步驟 4 / 4</span>
+<span class="text-secondary font-bold">(100%)</span>
+</div>
+<!-- Audio Narration Pill Button -->
+<button class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-all active:scale-95 shadow-sm" id="voiceNarrateBtn">
+<span class="material-symbols-outlined text-[18px] text-primary" id="voiceIcon">volume_up</span>
+<span class="text-label-sm font-label-sm font-medium" id="voiceLabel">語音朗讀</span>
+</button>
+</div>
+<!-- 4-Segment Progress Indicator (All Filled for 100%) -->
+<div class="grid grid-cols-4 gap-1.5 w-full mt-1">
+<div class="h-1.5 rounded-full bg-primary"></div>
+<div class="h-1.5 rounded-full bg-primary"></div>
+<div class="h-1.5 rounded-full bg-primary"></div>
+<div class="h-1.5 rounded-full bg-primary shadow-[0_0_8px_rgba(168,51,1,0.35)]"></div>
+</div>
+</div>
+<!-- Step Meta & Title Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.06)] flex flex-col gap-space-sm mb-space-lg">
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-[15px] text-primary">timer</span>
+        約 2~3 分鐘
+      </span>
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-on-secondary-container bg-secondary-container/40 px-2.5 py-1 rounded-full font-medium">
+<span class="material-symbols-outlined text-[15px] text-secondary">restaurant</span>
+        餐廳級立體捲麵 Plating
+      </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight leading-snug">
+      義式深匙高位捲麵，立體金字塔立體擺盤
+    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+      利用深型湯勺配合長料理夾，在勺內高位順時針旋轉捲緊成緊密飽滿的麵捲，垂直滑入溫熱陶盤中心，點綴金黃脆蒜片與現刨起司雪，立體鎖住醬汁熱氣。
+    </p>
+</div>
+<!-- Gourmet Visual Photography Showcase -->
+<div class="relative w-full rounded-2xl overflow-hidden shadow-[0_8px_24px_rgba(30,24,18,0.12)] mb-space-lg group bg-surface-container">
+<div class="aspect-[16/10] w-full relative">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Close up dynamic culinary food photography of a chef using a large silver vintage ladle and carving fork to twirl and plate a golden twirled pyramid tower of creamy garlic butter spaghetti pasta onto a warm speckled white ceramic rustic dish. Crispy golden sliced garlic chips, freshly grated parmesan cheese falling like delicate snowflakes, finely chopped green flat-leaf parsley, soft warm tavern restaurant dining background with wine glass." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwZohk8CQRGDO4fyPzhdmAQ3802gMn7WKSIHrO5qxoUd67FXcSc5MNWn18drZgbQt9M8Rh4LUJboz0dD4wYaUBg65jOiArKUMEV8e3MH1C0F9QM6H2RsXYGDhiSi7HNSF7FXuNA4fVYcyo5unsfRX7jKGRaHAjWbiHU8AGNeQDrq0zHDzfV9XfUpd6CpmbPYfXoIcGPWK6W9W0BFMzo9jTX1eE1FrwREQfnK1nRTKj"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/85 via-transparent to-black/20 pointer-events-none"></div>
+<!-- Live Zoom/Inspect Indicator -->
+<div class="absolute top-3 right-3 bg-inverse-surface/60 backdrop-blur-md text-inverse-on-surface px-2.5 py-1 rounded-full flex items-center gap-1 text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[14px]">fit_screen</span>
+        標準擺盤示意
+      </div>
+<!-- Chef Status Callout on Image -->
+<div class="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-inverse-surface/90 backdrop-blur-md shadow-md text-inverse-on-surface flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[20px] shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">stars</span>
+<div class="flex flex-col min-w-0">
+<p class="font-label-sm font-bold text-primary-fixed tracking-wide uppercase">主廚出盤黃金標準</p>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/95 leading-snug mt-0.5">
+            麵塔直立不塌陷，盤底微聚乳化金黃醬汁，蒜香與麥香立體蒸騰。
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Essential Tools Section -->
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">kitchen</span>
+        本步驟必備器具 (3 件)
+      </h3>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded-full">點擊圖標查看技巧</span>
+</div>
+<!-- 3 Tools Horizontal / Stack Layout -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<!-- Tool 1 -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-[0_2px_8px_rgba(30,24,18,0.04)] flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">soup_kitchen</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">義式深型料理湯勺</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Deep Sauce Ladle</span>
+</div>
+<button class="w-7 h-7 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" title="工具提示">
+<span class="material-symbols-outlined text-[18px]">info</span>
+</button>
+</div>
+<!-- Tool 2 -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-[0_2px_8px_rgba(30,24,18,0.04)] flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">flatware</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">長柄料理夾 / 肉叉</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Carving Fork / Tongs</span>
+</div>
+<button class="w-7 h-7 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" title="工具提示">
+<span class="material-symbols-outlined text-[18px]">info</span>
+</button>
+</div>
+<!-- Tool 3 -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-[0_2px_8px_rgba(30,24,18,0.04)] flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-[24px]">dinner_dining</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">溫熱熟食陶盤 45°C</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Warmed Ceramic Plate</span>
+</div>
+<button class="w-7 h-7 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" title="工具提示">
+<span class="material-symbols-outlined text-[18px]">info</span>
+</button>
+</div>
+</div>
+<!-- Tooltip Callout -->
+<div class="bg-secondary-container/30 rounded-xl p-3 flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">lightbulb</span>
+<p class="font-body-sm text-body-sm text-on-secondary-container leading-relaxed">
+        深型湯勺能提供半圓型導流弧底，料理夾順時針垂直旋轉能將麵條緊實咬合成鳥巢狀，出盤時不易倒塌鬆散。
+      </p>
+</div>
+</div>
+<!-- Plating Method: 義大利名廚立體捲麵 3 步訣 -->
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">swap_calls</span>
+        義式名廚立體捲麵 3 步訣
+      </h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Twirl &amp; Slide</span>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Step 1 Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_4px_16px_rgba(30,24,18,0.05)] flex items-start gap-3.5">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-headline-sm text-headline-sm shrink-0">
+          1
+        </div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">深勺托底 · 垂直夾取</span>
+<span class="text-label-sm font-label-sm text-primary px-1.5 py-0.2 bg-primary-fixed/40 rounded">基底定位</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            左手持握深湯勺平放於鍋邊，右手持長料理夾夾起適量（約 80~100g）飽含乳化奶油醬汁的長麵，直立插入深勺中心底部。
+          </p>
+</div>
+</div>
+<!-- Step 2 Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_4px_16px_rgba(30,24,18,0.05)] flex items-start gap-3.5">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-headline-sm text-headline-sm shrink-0">
+          2
+        </div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">順時針高位旋轉 360°</span>
+<span class="text-label-sm font-label-sm text-secondary px-1.5 py-0.2 bg-secondary-container/60 rounded">核心定型</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            手腕順時針平穩旋轉 4 至 5 圈，配合手肘微向上提拉 3 公分，使麵身自然向內纏繞成緊湊飽滿、無雜亂鬚邊的圓柱形麵巢。
+          </p>
+</div>
+</div>
+<!-- Step 3 Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_4px_16px_rgba(30,24,18,0.05)] flex items-start gap-3.5">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-headline-sm text-headline-sm shrink-0">
+          3
+        </div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">盤心垂降 · 輕壓抽出</span>
+<span class="text-label-sm font-label-sm text-tertiary px-1.5 py-0.2 bg-tertiary-fixed/60 rounded">立體成形</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            將湯勺緊貼溫盤中心呈 45° 角，讓麵捲垂直滑入盤心；長夾輕抵頂部維持高度並順向抽離，呈現高聳挺立的金字塔麵塔。
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Garnish & Finishing Touches -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.06)] flex flex-col gap-space-sm mb-space-lg">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">flare</span>
+        最終黃金點綴層次 (Finishing Touches)
+      </h3>
+<span class="text-label-sm font-label-sm text-on-surface-variant">完美入味細節</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+<!-- Garnish 1 -->
+<div class="bg-surface-container-low p-3.5 rounded-xl flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">cookie</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">酥脆金黃蒜片</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+            均勻散落在麵塔頂部與盤緣，保留極致脆度與濃郁蒜焦香。
+          </span>
+</div>
+</div>
+<!-- Garnish 2 -->
+<div class="bg-surface-container-low p-3.5 rounded-xl flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">grain</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">現刨帕瑪森起司絲</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+            趁溫熱陶盤化開，細密如初雪覆蓋，增添醇郁鹹香尾韻。
+          </span>
+</div>
+</div>
+<!-- Garnish 3 -->
+<div class="bg-surface-container-low p-3.5 rounded-xl flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">eco</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">義大利平葉巴西里</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+            切細碎點綴翠綠生氣，中和奶油厚度，提振清新草本芬芳。
+          </span>
+</div>
+</div>
+<!-- Garnish 4 -->
+<div class="bg-surface-container-low p-3.5 rounded-xl flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">opacity</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">黑胡椒 + EVOO 初榨油</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+            盤緣現磨粗粒黑胡椒，微淋 3 滴冷壓橄欖油增添果香光澤。
+          </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Chef's Secret Tips -->
+<div class="bg-surface-container-high/60 rounded-xl p-space-md flex flex-col gap-3 mb-space-xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">light</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">主廚美味關鍵秘訣 (Pro Tips)</h3>
+</div>
+<div class="flex flex-col gap-2.5">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">warning</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+<strong class="text-on-surface font-semibold">擺盤防倒秘訣：</strong>
+          長麵夾取份量切忌過量（約 80~100g 最佳），過大份量容易導致麵巢重心偏移而側傾塌陷。
+        </p>
+</div>
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">thermostat</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+<strong class="text-on-surface font-semibold">溫盤的重要儀式：</strong>
+          義大利麵溫降速度極快，冰冷餐盤會使乳化奶油瞬間凝固。將餐盤預熱至約 45°C 能確保最後一口依舊柔滑順口。
+        </p>
+</div>
+</div>
+</div>
+<!-- Bottom CTA Actions & Celebration -->
+<div class="flex flex-col gap-3">
+<!-- Main Interactive CTA -->
+<button class="w-full h-13 py-3.5 px-6 rounded-xl bg-primary hover:bg-primary-container active:scale-[0.99] text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2.5 shadow-[0_8px_24px_rgba(168,51,1,0.28)] transition-all cursor-pointer" id="completeDishBtn">
+<span class="material-symbols-outlined text-[22px]">celebration</span>
+<span>完成料理，打卡記錄！</span>
+</button>
+<!-- Secondary Navigation Button -->
+<button class="w-full h-12 py-3 px-5 rounded-xl bg-surface-container-lowest hover:bg-surface-container-low active:scale-[0.99] text-on-surface font-label-md text-label-md flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(30,24,18,0.06)] transition-all" onclick="history.back()">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>上一步 (步驟 3: 收汁起司乳化)</span>
+</button>
+<!-- Contextual Links -->
+<div class="flex items-center justify-center gap-4 mt-2">
+<button class="flex items-center gap-1 text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors py-1">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+        查看食譜總覽
+      </button>
+<span class="text-surface-dim font-bold">·</span>
+<button class="flex items-center gap-1 text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors py-1">
+<span class="material-symbols-outlined text-[16px]">hardware</span>
+        捲麵工具指南
+      </button>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    // Audio narration toggle state
+    const voiceBtn = document.getElementById('voiceNarrateBtn');
+    const voiceIcon = document.getElementById('voiceIcon');
+    const voiceLabel = document.getElementById('voiceLabel');
+    let isPlaying = false;
+
+    if (voiceBtn) {
+      voiceBtn.addEventListener('click', function() {
+        isPlaying = !isPlaying;
+        if (isPlaying) {
+          voiceIcon.textContent = 'pause_circle';
+          voiceLabel.textContent = '暫停朗讀';
+          voiceBtn.classList.add('bg-primary-fixed', 'text-on-primary-fixed');
+        } else {
+          voiceIcon.textContent = 'volume_up';
+          voiceLabel.textContent = '語音朗讀';
+          voiceBtn.classList.remove('bg-primary-fixed', 'text-on-primary-fixed');
+        }
+      });
+    }
+
+    // Celebration Button Interaction
+    const completeBtn = document.getElementById('completeDishBtn');
+    if (completeBtn) {
+      completeBtn.addEventListener('click', function() {
+        const originalHtml = completeBtn.innerHTML;
+        completeBtn.innerHTML = `
+          <span class="material-symbols-outlined text-[22px] animate-spin">progress_activity</span>
+          <span>記錄成功！正在生成成果卡...</span>
+        `;
+        setTimeout(() => {
+          completeBtn.innerHTML = `
+            <span class="material-symbols-outlined text-[22px]">check_circle</span>
+            <span>太棒了！料理大功告成 🎉</span>
+          `;
+          completeBtn.classList.remove('bg-primary');
+          completeBtn.classList.add('bg-secondary');
+        }, 800);
+      });
+    }
+  })();
+</script></main>
+<script src="../pwa-register.js"></script></body></html>
+

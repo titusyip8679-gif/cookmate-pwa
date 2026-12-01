@@ -1,0 +1,354 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="mobile_stack" name="shell-type"/>
+<title>食譜詳情</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        width: 100vw;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+      .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      .pt-safe {
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      main > :first-child {
+        margin-top: 0 !important;
+      }
+      main > :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-container": "#ca4a1c",
+            "on-surface-variant": "#59413a",
+            "secondary-fixed-dim": "#9dd3aa",
+            "on-secondary-container": "#3b6d4b",
+            "surface-bright": "#fbf9f6",
+            "primary-fixed-dim": "#ffb59d",
+            "tertiary-fixed-dim": "#88ceff",
+            "on-primary-fixed": "#390b00",
+            "outline": "#8d7168",
+            "on-tertiary-fixed-variant": "#004c6e",
+            "surface-container-highest": "#e4e2df",
+            "error": "#ba1a1a",
+            "secondary-container": "#b6edc2",
+            "inverse-on-surface": "#f2f0ed",
+            "surface": "#fbf9f6",
+            "on-secondary-fixed": "#00210e",
+            "surface-dim": "#dbdad7",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed-variant": "#1e5031",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-container": "#fffbff",
+            "surface-container": "#efeeeb",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "outline-variant": "#e1bfb5",
+            "tertiary": "#00628d",
+            "tertiary-container": "#007cb1",
+            "on-surface": "#1b1c1a",
+            "inverse-surface": "#30312f",
+            "on-background": "#1b1c1a",
+            "primary-fixed": "#ffdbd0",
+            "on-primary-fixed-variant": "#842500",
+            "on-tertiary-fixed": "#001e2f",
+            "secondary": "#376847",
+            "surface-container-high": "#eae8e5",
+            "on-tertiary-container": "#fcfcff",
+            "inverse-primary": "#ffb59d",
+            "surface-variant": "#e4e2df",
+            "primary": "#a83301",
+            "surface-tint": "#ab3504",
+            "on-error": "#ffffff",
+            "error-container": "#ffdad6",
+            "surface-container-low": "#f5f3f0",
+            "background": "#fbf9f6",
+            "secondary-fixed": "#b9efc5",
+            "tertiary-fixed": "#c8e6ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-sm": ["DM Sans"],
+            "body-md": ["DM Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-lg": ["DM Sans"]
+          },
+          "fontSize": {
+            "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+            "label-lg": ["15px", {"lineHeight": "20px", "fontWeight": "600"}],
+            "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+            "label-md": ["13px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen">
+<header class="fixed top-0 w-full z-40 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(30,24,18,0.06)]">
+<div class="h-16 px-margin flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<button aria-label="返回" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors shrink-0" onclick="history.back()">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm text-on-surface truncate">食譜詳情</h1>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="收藏食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[22px]">bookmark</span>
+</button>
+<button aria-label="分享食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[22px]">share</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1"><div class="flex flex-col w-full relative -mx-margin">
+<!-- Parent Backdrop Context: Simulating Step 2 Background with Warm Culinary Photography -->
+<div class="relative w-full h-[180px] overflow-hidden -mt-2">
+<img class="w-full h-full object-cover brightness-[0.7] filter blur-[2px] scale-105" data-alt="Rustic French kitchen scene with a cast iron cocotte pan sizzling with colorful diced zucchini, yellow bell peppers, red onions, fresh thyme sprigs and garlic cloves bubbling on a gas stove in warm golden afternoon sunlight, rustic copper pots and olive oil bottle in soft focus background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA37ownz6SAt9UWxRcID1fNBeCRfZabrxyofz7KPqKHv4vcfOvSH23iuueOyIa4asB6t_8W0muy7ZILG3Pf76wTNX-kgRslm5_Rqq4JyHnESaeG4VvZhqa9PDPTWLspj1AMyuLC5b8uhm8qHhkRZlptYra7AmtcXvjXVcLCBt65pGtisVYUaTWbL7NoWFSB-YyAkRharHsEOCKdgDf0dYCFeGx-NUtC-19F8g8Y6fVR"/>
+<div class="absolute inset-0 bg-inverse-surface/40 backdrop-blur-[3px] flex flex-col justify-start p-margin text-on-primary">
+<div class="flex items-center gap-2 opacity-90">
+<span class="material-symbols-outlined text-[18px]">skillet</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">步驟 02 / 06 · 烹飪中</span>
+</div>
+<p class="font-headline-sm text-headline-sm font-bold text-surface-container-lowest mt-1 drop-shadow-sm">原鍋爆香鮮蔬底料</p>
+</div>
+</div>
+<!-- Interactive Slide-up Bottom Sheet Modal -->
+<div class="relative w-full bg-surface-bright rounded-t-[28px] shadow-[0_-12px_40px_rgba(30,24,18,0.22)] -mt-10 z-20 flex flex-col pt-3 pb-8 px-margin transition-all duration-300">
+<!-- Drag Pill Handle -->
+<div class="w-12 h-1.5 bg-surface-dim rounded-full mx-auto mb-3 cursor-grab"></div>
+<!-- Header Section -->
+<div class="flex items-start justify-between gap-space-sm pb-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-11 h-11 rounded-full bg-primary-fixed flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]" style="font-variation-settings: 'FILL' 1;">mode_heat</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="bg-primary/10 text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-semibold">🚨 主廚實戰控水指南</span>
+<span class="bg-secondary-container/60 text-secondary font-label-sm text-label-sm px-2 py-0.5 rounded-full">急救避坑</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-0.5 leading-snug truncate">蔬菜出水過多急救術</h2>
+</div>
+</div>
+<button aria-label="關閉急救抽屜" class="w-9 h-9 rounded-full bg-surface-container-high hover:bg-surface-variant text-on-surface-variant flex items-center justify-center shrink-0 transition-transform active:scale-95" onclick="history.back()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Scrollable Body Content -->
+<div class="flex flex-col gap-space-lg mt-space-sm">
+<!-- 10-Second Quick Formula Bar (Highlighted First for Kitchen Urgency) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.05)]">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-md text-label-md text-primary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">bolt</span> 10秒急救速查口訣
+          </span>
+<span class="font-label-sm text-label-sm text-outline">鍋中正咕嚕出水時請照做</span>
+</div>
+<div class="grid grid-cols-4 gap-1.5 text-center">
+<div class="bg-primary-fixed/50 rounded-lg py-2 px-1 flex flex-col items-center">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center font-bold mb-1">1</span>
+<span class="font-label-md text-label-md font-bold text-on-primary-fixed">開</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant scale-90">大火開蓋</span>
+</div>
+<div class="bg-primary-fixed/50 rounded-lg py-2 px-1 flex flex-col items-center">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center font-bold mb-1">2</span>
+<span class="font-label-md text-label-md font-bold text-on-primary-fixed">撥</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant scale-90">推開周圍</span>
+</div>
+<div class="bg-primary-fixed/50 rounded-lg py-2 px-1 flex flex-col items-center">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center font-bold mb-1">3</span>
+<span class="font-label-md text-label-md font-bold text-on-primary-fixed">蒸</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant scale-90">快蒸水分</span>
+</div>
+<div class="bg-primary-fixed/50 rounded-lg py-2 px-1 flex flex-col items-center">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center font-bold mb-1">4</span>
+<span class="font-label-md text-label-md font-bold text-on-primary-fixed">炒</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant scale-90">滋響再炒</span>
+</div>
+</div>
+</div>
+<!-- Why it happens (Culinary Science Accordion-like Card) -->
+<div class="bg-surface-container-low rounded-xl p-space-md">
+<div class="flex items-center gap-2 text-on-surface mb-1">
+<span class="material-symbols-outlined text-secondary text-[20px]">science</span>
+<h3 class="font-headline-sm text-headline-sm font-semibold">為什麼蔬菜一下鍋會狂出水？</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          新鮮蔬菜（尤其櫛瓜、洋蔥與甜椒）細胞含水量高達 90% 以上。若鍋溫不夠高、過早下鹽，或一口氣塞滿鍋面，滲透壓會瞬時壓破細胞壁引發「雪崩式出水」。這會使鍋溫暴跌至 100°C 以下，導致「炒香（Sauté）」淪為「水煮蔬菜（Boiling）」，阻斷焦糖化梅納反應。
+        </p>
+</div>
+<!-- 4 Rescue Strategies -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold flex items-center gap-1.5 px-0.5">
+<span class="material-symbols-outlined text-primary text-[22px]">medical_services</span>
+          4 大主廚實戰急救秘笈
+        </h3>
+<!-- Rescue Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.06)] flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="bg-primary-container/15 text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">秘笈 01</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> 核心應對
+            </span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">大火蒸發開蓋法 · 絕不蓋鍋蓋</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            果斷轉為中大火，保持完全開蓋，讓出水迅速化為蒸氣散逸。只要聽到鍋底重新由軟爛的咕嚕泡水聲轉為清脆的「滋滋作響（Sizzle）」，表示水分已收乾，焦香便能即刻復甦。
+          </p>
+</div>
+<!-- Rescue Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.06)] flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="bg-primary-container/15 text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">秘笈 02</span>
+<span class="font-label-sm text-label-sm text-outline font-medium">調味時機</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">先炒後鹽黃金律 · 延後下鹽時機</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            若尚未調味，切勿在此時加鹽！請嚴格等待洋蔥邊緣微微透出金黃焦化糖色時，再撒入海鹽與黑胡椒，能有效鎖定細胞內部水分，保持蔬菜脆度。
+          </p>
+</div>
+<!-- Rescue Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.06)] flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="bg-primary-container/15 text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">秘笈 03</span>
+<span class="font-label-sm text-label-sm text-outline font-medium">熱區調配</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">鍋底分區推開法 · 騰出蒸發熱區</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            若鍋底積水嚴重，立即用木鏟將蔬菜撥往鑄鐵鍋四周成甜甜圈環形，將瓦斯爐芯正中央最熱的受熱點空出，積水匯流中央後能在數十秒內急速沸騰滾乾。
+          </p>
+</div>
+<!-- Rescue Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_rgba(30,24,18,0.06)] flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="bg-primary-container/15 text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">秘笈 04</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">香氣乳化</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">補一匙冷奶油／特級橄欖油乳化</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            在水分近乎蒸乾的剎那，沿鍋緣補入 1/2 茶匙冷奶油或特級初榨橄欖油。剩餘微量高湯水氣與油脂快速搖晃乳化，能把焦香鍋底精華（Fond）溫柔重新裹覆在蔬菜表面。
+          </p>
+</div>
+</div>
+<!-- Preparation checklist for next time -->
+<div class="bg-secondary-fixed/30 rounded-xl p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[20px]">lightbulb</span>
+<h4 class="font-label-lg text-label-lg font-bold">💡 預防下次出水的 3 個備料關鍵</h4>
+</div>
+<ul class="flex flex-col gap-2 font-body-sm text-body-sm text-on-surface">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check</span>
+<span><strong>切面吸乾：</strong>櫛瓜、洋蔥切塊後，下鍋前以廚房紙巾輕壓吸去表面游離水珠。</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check</span>
+<span><strong>鍋面預熱充沛：</strong>鑄鐵鍋底需均勻熱透、油面泛起微微波紋時再下蔬菜。</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check</span>
+<span><strong>分批翻炒：</strong>若份量偏大，分兩批爆香，避免瞬間吸乾鍋底蓄熱。</span>
+</li>
+</ul>
+</div>
+<!-- Action Confirmation & Reassurance -->
+<div class="flex flex-col gap-space-sm pt-2">
+<button class="w-full h-12 bg-primary text-on-primary rounded-xl font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(202,74,28,0.28)] active:scale-[0.99] transition-transform" onclick="history.back()" type="button">
+<span class="material-symbols-outlined text-[20px]">done_all</span>
+          我已掌握控水訣竅 · 返回爆香步驟
+        </button>
+<p class="font-label-sm text-label-sm text-center text-outline">
+          主廚提醒：只要及時轉大火蒸散水分，蔬菜依然能炒出焦糖果香！
+        </p>
+</div>
+</div>
+</div>
+</div></main>
+<script src="../pwa-register.js"></script></body></html>
+

@@ -1,0 +1,410 @@
+﻿<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta name="theme-color" content="#a83301"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><link rel="manifest" href="../manifest.json"/><link rel="apple-touch-icon" href="../icons/icon-192.png"/><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="mobile_stack" name="shell-type"/>
+<title>步驟教學 (步驟 3)   倒入番茄與雞肉慢燉</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        width: 100vw;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+      .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      .pt-safe {
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      main > :first-child {
+        margin-top: 0 !important;
+      }
+      main > :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-container": "#ca4a1c",
+            "on-surface-variant": "#59413a",
+            "secondary-fixed-dim": "#9dd3aa",
+            "on-secondary-container": "#3b6d4b",
+            "surface-bright": "#fbf9f6",
+            "primary-fixed-dim": "#ffb59d",
+            "tertiary-fixed-dim": "#88ceff",
+            "on-primary-fixed": "#390b00",
+            "outline": "#8d7168",
+            "on-tertiary-fixed-variant": "#004c6e",
+            "surface-container-highest": "#e4e2df",
+            "error": "#ba1a1a",
+            "secondary-container": "#b6edc2",
+            "inverse-on-surface": "#f2f0ed",
+            "surface": "#fbf9f6",
+            "on-secondary-fixed": "#00210e",
+            "surface-dim": "#dbdad7",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed-variant": "#1e5031",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-container": "#fffbff",
+            "surface-container": "#efeeeb",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "outline-variant": "#e1bfb5",
+            "tertiary": "#00628d",
+            "tertiary-container": "#007cb1",
+            "on-surface": "#1b1c1a",
+            "inverse-surface": "#30312f",
+            "on-background": "#1b1c1a",
+            "primary-fixed": "#ffdbd0",
+            "on-primary-fixed-variant": "#842500",
+            "on-tertiary-fixed": "#001e2f",
+            "secondary": "#376847",
+            "surface-container-high": "#eae8e5",
+            "on-tertiary-container": "#fcfcff",
+            "inverse-primary": "#ffb59d",
+            "surface-variant": "#e4e2df",
+            "primary": "#a83301",
+            "surface-tint": "#ab3504",
+            "on-error": "#ffffff",
+            "error-container": "#ffdad6",
+            "surface-container-low": "#f5f3f0",
+            "background": "#fbf9f6",
+            "secondary-fixed": "#b9efc5",
+            "tertiary-fixed": "#c8e6ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-sm": ["DM Sans"],
+            "body-md": ["DM Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-lg": ["DM Sans"]
+          },
+          "fontSize": {
+            "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+            "label-lg": ["15px", {"lineHeight": "20px", "fontWeight": "600"}],
+            "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+            "label-md": ["13px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen">
+<header class="fixed top-0 w-full z-40 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(30,24,18,0.06)]">
+<div class="h-16 px-margin flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<button aria-label="返回" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors shrink-0" onclick="history.back()">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm text-on-surface truncate">步驟教學 (步驟 3)   倒入番茄與雞肉慢燉</h1>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="收藏食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[22px]">bookmark</span>
+</button>
+<button aria-label="分享食譜" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[22px]">share</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1"><div class="flex flex-col w-full relative -mx-margin px-margin -mt-4 pb-12 overflow-hidden">
+<!-- BACKGROUND COOKING VIEW (Dimmed & Blurred Behind Drawer) -->
+<div class="relative w-full rounded-2xl overflow-hidden bg-surface-container shadow-sm mb-6 pointer-events-none select-none filter blur-[1.5px] opacity-40">
+<div class="relative w-full aspect-[16/10] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Golden crisp chicken thighs simmering in rich Provençal tomato ratatouille stew with zucchini, bell peppers, fresh basil, and thyme inside an enameled red cast iron shallow braiser pan on a rustic wooden dining table with crusty baguette and wine." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZmMKTALeC3jkghuG5L6dF57M_7rqSo83PGPYRnmJXcQx8qW3XoNHn13hN5tZeabwZ5T8wsktck4MF5zDSoUwq16Ln3bno81jK1B9dFRhB5J2G9AgK2um4YGDK54oFA2Fxb0Lq6Qj2OXKUDN_okWBdtcKmYeuNPAqT1FQ4ZIZE8Fhug8KiTu3qBZkRcsQKP3BQLqS0Gw2PZrPlLTeyrfjhWViJJyxZPB-2zZLHh_Hx"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+<div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-on-primary">
+<div>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary/90 text-on-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">skillet</span> 步驟 4 · 大火收汁出鍋
+          </span>
+<p class="font-headline-sm text-headline-sm text-on-primary mt-1">普羅旺斯燉雞 · 鑄鐵原鍋上桌準備</p>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary text-on-secondary font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[16px]">timer</span>
+<span class="tabular-nums font-bold">03:45</span>
+</div>
+</div>
+</div>
+</div>
+<!-- BACKDROP OVERLAY -->
+<div class="fixed inset-0 bg-inverse-surface/60 backdrop-blur-md z-40 transition-opacity duration-300" id="modal-backdrop"></div>
+<!-- EXPANDED BOTTOM SHEET DRAWER CONTAINER -->
+<aside class="fixed inset-x-0 bottom-0 z-50 max-h-[813px] flex flex-col bg-surface-container-lowest rounded-t-[28px] shadow-[0_-8px_32px_rgba(30,24,18,0.18)] transition-transform duration-300 ease-out pb-safe" id="bottom-sheet">
+<!-- Drag Handle & Sticky Header Section -->
+<div class="w-full pt-3 pb-2 px-margin flex flex-col items-center shrink-0 border-b-0 relative">
+<div class="w-12 h-1.5 rounded-full bg-surface-container-highest cursor-grab active:cursor-grabbing mb-3"></div>
+<div class="w-full flex items-start justify-between gap-space-sm">
+<div class="flex flex-col min-w-0 pr-2">
+<div class="flex flex-wrap items-center gap-2 mb-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm shadow-sm">
+<span class="material-symbols-outlined text-[13px]">shield</span> 主廚高溫防護指南
+            </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">restaurant</span> 出鍋端盤必備
+            </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface flex items-center gap-1.5">
+            加厚隔熱防燙手套
+            <span class="font-label-md text-label-md px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-normal">雙手防燙款</span>
+</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            耐熱 280°C · 雙層矽膠防滑抓紋 · 原鍋上桌防護之魂
+          </p>
+</div>
+<button aria-label="關閉彈窗" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors shrink-0" id="close-drawer-btn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Drawer Body -->
+<div class="w-full overflow-y-auto px-margin pt-2 pb-6 flex flex-col gap-5 no-scrollbar">
+<!-- SECTION 1: 10 秒端鍋速查口訣 (Scan-at-a-Glance Badges) -->
+<section class="flex flex-col bg-surface-container-low rounded-2xl p-4 shadow-sm">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary text-[20px]">bolt</span>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold tracking-tight">10 秒端鍋速查口訣</h3>
+<span class="ml-auto font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">行動前複誦</span>
+</div>
+<div class="grid grid-cols-2 gap-2.5">
+<!-- ① 查 -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl p-3 shadow-sm">
+<div class="flex items-center gap-1.5 mb-1 text-primary">
+<span class="w-5 h-5 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-[12px]">1</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">查 · 乾燥</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">確認乾燥無水氣，濕布嚴禁碰熱鐵以防瞬間蒸氣燙傷。</p>
+</div>
+<!-- ② 戴 -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl p-3 shadow-sm">
+<div class="flex items-center gap-1.5 mb-1 text-primary">
+<span class="w-5 h-5 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-[12px]">2</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">戴 · 完全</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">雙手完整穿戴到位，厚實袖口覆蓋手腕以上關節。</p>
+</div>
+<!-- ③ 握 -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl p-3 shadow-sm">
+<div class="flex items-center gap-1.5 mb-1 text-primary">
+<span class="w-5 h-5 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-[12px]">3</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">握 · 深扣</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">雙手虎口深扣雙耳，拇指壓緊菱格防滑紋全面咬合。</p>
+</div>
+<!-- ④ 移 -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl p-3 shadow-sm">
+<div class="flex items-center gap-1.5 mb-1 text-primary">
+<span class="w-5 h-5 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-[12px]">4</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">移 · 平托</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">水平起鍋平穩端起，平移穩妥放置於中央厚木餐墊。</p>
+</div>
+</div>
+</section>
+<!-- SECTION 2: 為什麼原鍋端上桌非「加厚隔熱手套」不可？ (3 Core Physical Safety Reasons) -->
+<section class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">為什麼非加厚隔熱手套不可？</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">物理防護解析</span>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Reason 1 -->
+<div class="flex gap-3 bg-surface-container-lowest rounded-2xl p-4 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-error-container text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">thermostat</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">阻隔 220°C 鑄鐵極限蓄熱</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+                琺瑯鑄鐵鍋雙耳為一體鑄造，金屬導熱性極強且蓄熱持久。普通抹布或單層棉布接觸 3 秒即熱穿透燙傷，<span class="text-primary font-medium">280°C 食品級隔熱厚矽膠+內層加厚棉</span> 能提供長達 30 秒以上的從容防護。
+              </p>
+</div>
+</div>
+<!-- Reason 2 -->
+<div class="flex gap-3 bg-surface-container-lowest rounded-2xl p-4 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">pan_tool</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">3.8kg 重裝整鍋端持，立體菱格抓紋防滑脫</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+                滿裝雞肉、番茄濃汁與蔬菜的鑄鐵鍋重達 4 公斤，滑膩油氣與蒸氣極易打滑。雙面立體菱格矽膠紋能牢牢咬緊鍋耳，形成高摩擦咬合，杜絕傾覆慘劇。
+              </p>
+</div>
+</div>
+<!-- Reason 3 -->
+<div class="flex gap-3 bg-surface-container-lowest rounded-2xl p-4 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-on-primary-fixed-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">air</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">阻擋大火收汁時爆開的滾燙蒸氣與油沫</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+                手套長度達 32cm，加長袖口能全方位覆蓋手腕與小臂肌膚，免受開蓋端取瞬間的高溫上升熱對流與微星油濺灼傷。
+              </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: 主廚端鍋上桌 4 大安全金律 (Chef Pot Handling Rules) -->
+<section class="flex flex-col bg-surface-container-lowest rounded-2xl p-4 shadow-sm">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">lightbulb</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">主廚端鍋上桌 4 大安全金律</h3>
+</div>
+<ul class="flex flex-col gap-3">
+<li class="flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-secondary/15 text-secondary flex items-center justify-center font-bold text-label-sm shrink-0 mt-0.5">1</span>
+<div class="flex flex-col">
+<strong class="font-label-md text-label-md text-on-surface font-semibold">清空動線律</strong>
+<span class="font-body-sm text-body-sm text-on-surface-variant">端鍋前確認從瓦斯爐到餐桌木墊路徑無任何雜物障礙，並示意同行家人避讓。</span>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-secondary/15 text-secondary flex items-center justify-center font-bold text-label-sm shrink-0 mt-0.5">2</span>
+<div class="flex flex-col">
+<strong class="font-label-md text-label-md text-on-surface font-semibold">木餐墊就位</strong>
+<span class="font-body-sm text-body-sm text-on-surface-variant">厚木墊或隔熱架已置中放妥，切勿端著 4 公斤滾燙重鍋單手尋找放置墊。</span>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-secondary/15 text-secondary flex items-center justify-center font-bold text-label-sm shrink-0 mt-0.5">3</span>
+<div class="flex flex-col">
+<strong class="font-label-md text-label-md text-on-surface font-semibold">雙手水平托穩</strong>
+<span class="font-body-sm text-body-sm text-on-surface-variant">雙臂同頻施力，上身保持直立重心，步伐平穩緩慢，嚴禁側傾避免紅醬湯汁溢濺。</span>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-secondary/15 text-secondary flex items-center justify-center font-bold text-label-sm shrink-0 mt-0.5">4</span>
+<div class="flex flex-col">
+<strong class="font-label-md text-label-md text-on-surface font-semibold">放置後靜置通知</strong>
+<span class="font-body-sm text-body-sm text-on-surface-variant">鍋底平穩落於木墊後，大聲提醒用餐者「鍋身與雙耳極燙，請勿徒手觸碰」。</span>
+</div>
+</li>
+</ul>
+</section>
+<!-- SECTION 4: 手套日常清潔與保養叮嚀 -->
+<section class="flex items-start gap-3 bg-surface-container-low rounded-2xl p-3.5">
+<span class="material-symbols-outlined text-primary text-[22px] shrink-0 mt-0.5">cleaning_services</span>
+<div class="flex flex-col min-w-0">
+<h4 class="font-label-md text-label-md text-on-surface font-bold">手套日常清潔與保養叮嚀</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+            外層矽膠若沾染番茄紅醬，於水龍頭下以洗潔精直接沖洗即可煥然一新；內層棉襯保持乾燥，定期懸掛陰乾通風，切忌受潮後接觸高溫鍋具。
+          </p>
+</div>
+</section>
+</div>
+<!-- Sticky Bottom CTA Section -->
+<div class="w-full px-margin pt-3 pb-4 bg-surface-container-lowest shadow-[0_-4px_16px_rgba(30,24,18,0.06)] flex flex-col items-center gap-2 shrink-0">
+<button class="w-full h-12 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 active:scale-[0.99] transition-transform shadow-md hover:bg-primary-container" id="confirm-drawer-btn">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>我已掌握端鍋防燙要訣 · 返回收汁步驟</span>
+</button>
+<p class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">info</span>
+        點擊確認或滑動手柄即可關閉本彈窗 · 鑄鐵極燙，安全第一！
+      </p>
+</div>
+</aside>
+</div>
+<script>
+  (function() {
+    const sheet = document.getElementById('bottom-sheet');
+    const backdrop = document.getElementById('modal-backdrop');
+    const closeBtn = document.getElementById('close-drawer-btn');
+    const confirmBtn = document.getElementById('confirm-drawer-btn');
+
+    function closeDrawer() {
+      if (!sheet || !backdrop) return;
+      sheet.style.transform = 'translateY(100%)';
+      backdrop.style.opacity = '0';
+      backdrop.style.pointerEvents = 'none';
+      setTimeout(() => {
+        sheet.classList.add('hidden');
+        backdrop.classList.add('hidden');
+      }, 300);
+    }
+
+    if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+    if (confirmBtn) confirmBtn.addEventListener('click', closeDrawer);
+    if (backdrop) backdrop.addEventListener('click', closeDrawer);
+  })();
+</script></main>
+<script src="../pwa-register.js"></script></body></html>
+
